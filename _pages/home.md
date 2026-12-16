@@ -106,27 +106,6 @@ permalink: /
   </div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════════
-     OPEN PROBLEMS  (data: _data/open_problems.yml)
-     ═══════════════════════════════════════════════════════════ -->
-<section class="band-paper" id="open-problems" aria-label="Open research problems">
-  <div class="section">
-    <div class="section-header reveal">
-      <span class="eyebrow">Where we want to go next</span>
-      <h2 class="section-title wide">Open problems we are working towards</h2>
-      <p class="section-lead">
-        Six questions at the edge of what neutron-star data and dense-matter theory can answer today.
-        Each is a starting point for a PhD, postdoc or master&rsquo;s project; none is a finished result.
-      </p>
-    </div>
-    {% include open-problems.html %}
-    <div class="op-cta reveal">
-      <a href="mailto:kumarbh@nitrkl.ac.in?subject=Research%20problem%20at%20NAP%20Lab" class="btn btn-primary">Discuss a problem</a>
-      <a href="{{ site.url }}{{ site.baseurl }}/research" class="btn btn-outline">Current research →</a>
-      <p>Have your own idea that fits? Write with a paragraph on it &mdash; we are happy to consider it.</p>
-    </div>
-  </div>
-</section>
 
 <!-- ═══════════════════════════════════════════════════════════
      PEOPLE

@@ -10,7 +10,7 @@
 # deadline: ISO date ("" = open until filled / see posting)
 # alt_urls: other URLs of the same post (so live feeds don't list it twice)
 # core: true when the topic is neutron stars / dense matter / nuclear astro.
-# Verified against the advertisers' pages on 2026-10-16 — always re-check the
+# Verified against the advertisers' pages on 2026-10-16 (India faculty block refreshed 2026-12-16) — always re-check the
 # posting before applying; deadlines can move.
 # ==========================================================================
 
@@ -130,3 +130,113 @@
   topics: "Rolling advert, applications processed periodically. Physics areas are in the linked Areas-of-Specialization PDF. Apply on the Pragati portal."
   core: false
   url: https://www.iitb.ac.in/job-vacancy-ad/rolling-advertisement-no-l-1025-26
+
+- title: "Assistant Professor, AP-2 (rolling advertisement, all departments incl. Physics)"
+  org: "Indian Institute of Technology Delhi"
+  region: Asia
+  country: India
+  level: faculty
+  deadline: 2026-12-31
+  start: ""
+  topics: "Rolling advert dated 17 Nov 2026 (AP-2); a separate PROF-2 advert covers Associate Professor and Professor. Special drive for reserved categories also open."
+  core: false
+  url: https://home.iitd.ac.in/jobs-iitd/
+
+- title: "Associate Professor / Professor (conventional drive 02/2026), all departments incl. Physics"
+  org: "Indian Institute of Technology (BHU) Varanasi"
+  region: Asia
+  country: India
+  level: faculty
+  deadline: 2026-12-22
+  start: ""
+  topics: "Levels 13A2 and 14A, online 2 to 22 Dec 2026. A rolling Assistant Professor advert (1/2026) also stays open; the Assistant Professor special drive is for reserved categories."
+  core: false
+  url: https://www.iitbhu.ac.in/contents/institute/dean/dofa/doc/adv_conventional_fa_022026_02122026.pdf
+
+- title: "Faculty recruitment R/01/2026 (all departments incl. Physics)"
+  org: "Indian Institute of Technology Kharagpur"
+  region: Asia
+  country: India
+  level: faculty
+  deadline: 2026-12-31
+  start: ""
+  topics: "Rolling advert, apply on the IIT Kharagpur faculty-application portal."
+  core: false
+  url: https://erp.iitkgp.ac.in/Jobs/auth/facapps.htm
+
+- title: "Assistant / Associate Professor / Professor, all departments incl. Physics"
+  org: "Indian Institute of Technology Dharwad"
+  region: Asia
+  country: India
+  level: faculty
+  deadline: 2026-12-31
+  start: ""
+  topics: "Window closes 31 Dec 2026 11:59 PM IST per the faculty page (the linked advert PDF is older, so check the page)."
+  core: false
+  url: https://www.iitdh.ac.in/faculty-recruitment
+
+- title: "Assistant Professor, rolling advertisement (physics included)"
+  org: "Indian Institute of Technology Roorkee"
+  region: Asia
+  country: India
+  level: faculty
+  deadline: ""
+  start: ""
+  topics: "Rolling; a separate special advertisement IITR/FR/2026/21 covers SC/ST/OBC/EWS/PwD candidates."
+  core: false
+  url: https://iitr.ac.in/Careers/static/Faculty_Positions/Rolling_Advertisement.pdf
+
+- title: "Faculty, rolling advertisement 2026-001 (domain specific, all levels)"
+  org: "Indian Institute of Technology Kanpur"
+  region: Asia
+  country: India
+  level: faculty
+  deadline: ""
+  start: ""
+  topics: "Rolling; check the domain list for Physics."
+  core: false
+  url: https://iitk.ac.in/dofa/rolling-2026-001-advertisement-domain-specific
+
+- title: "Faculty, rolling advertisement (all levels, year-round)"
+  org: "Indian Institute of Technology Gandhinagar"
+  region: Asia
+  country: India
+  level: faculty
+  deadline: ""
+  start: ""
+  topics: "Rolling all year; Physics is a department."
+  core: false
+  url: https://iitgn.ac.in/careers/faculty-rolling-advertisement
+
+- title: "Faculty search IITJMU/Faculty/01/2026 (all levels)"
+  org: "Indian Institute of Technology Jammu"
+  region: Asia
+  country: India
+  level: faculty
+  deadline: ""
+  start: ""
+  topics: "Rolling; check the posting for Physics."
+  core: false
+  url: https://iitjammu.ac.in/faculty-search-cum-selection
+
+- title: "Assistant / Associate Professor / Professor, all departments incl. Physics"
+  org: "IISER Thiruvananthapuram"
+  region: Asia
+  country: India
+  level: faculty
+  deadline: ""
+  start: ""
+  topics: "Rolling deadline; Grade 1 and Grade 2 Assistant Professor."
+  core: false
+  url: https://www.iisertvm.ac.in/pages/faculty-positions
+
+- title: "Faculty positions, Physics (Pilani: quantum materials / condensed matter; Dubai: quantum information)"
+  org: "BITS Pilani (private university)"
+  region: Asia
+  country: India
+  level: faculty
+  deadline: ""
+  start: ""
+  topics: "Assistant Professor to Senior Professor. Physics sub-areas open per the 30 Oct 2026 page: Pilani condensed matter, Dubai nuclear/HEP/cosmology/astrophysics (quantum information/computing)."
+  core: false
+  url: https://www.bits-pilani.ac.in/career/on-campus/
