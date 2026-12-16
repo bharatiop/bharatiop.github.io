@@ -4,15 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{% if page.title %}{{ page.title }} — {% endif %}NAP Lab · Nuclear Astrophysics @ NIT Rourkela</title>
-  <meta name="description" content="{{ page.excerpt | default: site.description | strip_html | truncate: 160 }}">
   <meta name="theme-color" content="#b31d0f">
 
   <!-- Social preview -->
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="{% if page.title %}{{ page.title }} — {% endif %}NAP Lab @ NIT Rourkela">
-  <meta property="og:description" content="{{ page.excerpt | default: site.description | strip_html | truncate: 160 }}">
   <meta property="og:image" content="{{ site.url }}{{ site.baseurl }}/images/papers/gw_fmode.png">
-  <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" href="{{ site.url }}{{ site.baseurl }}/favicon.ico">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,7 +15,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=PT+Sans:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ site.url }}{{ site.baseurl }}/css/main.css">
   <link rel="stylesheet" href="{{ site.url }}{{ site.baseurl }}/css/live.css">
-  {% seo %}
+  {% seo title=false %}
 </head>
 
 <body class="{% if page.permalink == '/' %}is-home{% else %}is-inner solid-nav{% endif %}">

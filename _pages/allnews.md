@@ -19,8 +19,16 @@ permalink: /allnews/
     <div class="news-year-label">2026</div>
     <div class="news-list">
       <div class="news-item">
+        <span class="news-date">7 December 2026</span>
+        <p class="news-text">New preprint: <em>The coldest neutron star bounds the flux of grand-unified magnetic monopoles</em> — <a href="https://arxiv.org/abs/2612.10460" target="_blank" rel="noopener">arXiv:2612.10460</a>.</p>
+      </div>
+      <div class="news-item">
+        <span class="news-date">September–November 2026</span>
+        <p class="news-text">Seven new preprints from the group (arXiv:2609.25175, 2610.10007, 2610.25224, 2610.25240, 2610.35156, 2610.39402, 2611.13954), and <em>Asteroseismology of neutron stars with axion-like-particle-mediated dark matter</em> appears in <a href="https://doi.org/10.3390/galaxies14050092" target="_blank" rel="noopener">Galaxies 14, 92 (2026)</a>.</p>
+      </div>
+      <div class="news-item">
         <span class="news-date">5 October 2026</span>
-        <p class="news-text">🎉 <strong>Congratulations to Sayantan Ghosh</strong> for successfully defending his PhD thesis. He joined NAP Lab in July 2022 and worked on quasinormal modes of neutron stars.</p>
+        <p class="news-text">🎉 <strong>Congratulations to Dr. Sayantan Ghosh</strong> for successfully defending his PhD thesis. He joined NAP Lab in July 2022 and worked on neutron-star oscillations, radial stability and spacetime curvature.</p>
       </div>
       <div class="news-item">
         <span class="news-date">August 2026</span>

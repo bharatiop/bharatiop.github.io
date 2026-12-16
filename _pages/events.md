@@ -55,7 +55,7 @@ permalink: /events/
   <div class="ev-timeline">
     <div class="ev-tl-item">
       <div class="ev-tl-date">5 Oct 2026</div>
-      <p>Sayantan Ghosh successfully defends his PhD thesis on quasinormal modes of neutron stars.</p>
+      <p>Sayantan Ghosh successfully defends his PhD thesis on neutron-star oscillations, radial stability and spacetime curvature.</p>
     </div>
     <div class="ev-tl-item">
       <div class="ev-tl-date">Jul 2026</div>
@@ -65,16 +65,8 @@ permalink: /events/
       <div class="ev-tl-date">23 Dec 2024</div>
       <p>Pinku Routaray wins the Best Poster Award at the DAE High Energy Physics Symposium, BHU.</p>
     </div>
-    <div class="ev-tl-item">
-      <div class="ev-tl-date">2023</div>
-      <p>Invited lecture on dark-matter admixed neutron stars at the DAE-BRNS National Symposium.</p>
-    </div>
-    <div class="ev-tl-item">
-      <div class="ev-tl-date">2022</div>
-      <p>Dr. Kumar serves as resource person for the SERB School on Nuclear Astrophysics, NIT Rourkela.</p>
-    </div>
   </div>
-  <div class="mt-6"><a href="{{ site.url }}{{ site.baseurl }}/allnews.html" class="btn btn-secondary">All lab news →</a></div>
+  <div class="mt-6"><a href="{{ site.url }}{{ site.baseurl }}/allnews/" class="btn btn-secondary">All lab news →</a></div>
 
   <details class="ev-archive">
     <summary>Earlier in 2026 (archive)</summary>

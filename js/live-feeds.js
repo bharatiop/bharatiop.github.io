@@ -78,7 +78,8 @@
   /* ---------- relevance ---------- */
   var CONF_RELEVANT = /neutron|compact (object|star)|dense|nuclear|gravitational|gravity|multi-?messenger|pulsar|equation of state|astrophys|dark matter|relativ|\bGW\b|LIGO|Virgo|KAGRA|LISA|Einstein Telescope|cosmic explorer|kilonova|supernova|magnetar|quark/i;
   var CORE_FIELD = /neutron[ -]stars?|dense (nuclear )?matter|equation[ -]of[ -]state|nuclear astrophysics|compact[ -]stars?|pulsar|hyperon|quark matter|asteroseismology/i;
-  var JOB_RELEVANT = /neutron|compact (object|star)|dense|nuclear (astro|theory)|gravitational[ -]wave|multi-?messenger|pulsar|equation of state|dark matter|relativ|astrophys|kilonova|supernova|\bGW\b/i;
+  var JOB_RELEVANT = /neutron[ -]star|compact (object|star)|dense (nuclear |baryonic )?matter|nuclear astrophysics|gravitational[ -]wave|multi-?messenger|pulsar|equation[ -]of[ -]state|dark matter|kilonova|supernova|\bGW\b/i;
+  var JOB_EXCLUDE = /lattice qcd|string theory|holograph|amplitudes|swampland|collider phenomenology/i;
   var PAPER_RELEVANT = /neutron|compact (star|object)|pulsar|dense (nuclear |baryonic )?matter|equation of state|hyperon|quark|quarkyonic|tidal deformab|f-mode|quasinormal|magnetar|kilonova|binary neutron|nuclear matter|symmetry energy|dark matter.*(star|stellar)|admixed/i;
 
   /* ---------- conferences ---------- */
@@ -145,6 +146,7 @@
     var desc = stripTags(m.description || '');
     var text = title + ' ' + desc + ' ' + (m.arxiv_categories || []).join(' ');
     if (!title || !JOB_RELEVANT.test(text)) return null;
+    if (JOB_EXCLUDE.test(title) && !CORE_FIELD.test(text)) return null;
     var deadline = iso10(m.deadline_date);
     if (deadline && deadline < today) return null;
     if (!deadline) {                      /* no deadline: keep only if recently touched */
@@ -432,6 +434,8 @@
 
     function visible() {
       var items = state.items.filter(function (p) {
+        /* homepage preview (limit > 0): skip posts closing within 2 days */
+        if (limit && p.deadline && daysBetween(today, p.deadline) < 2) return false;
         if (state.level === 'phd' || state.level === 'postdoc' || state.level === 'faculty') { if (p.level !== state.level) return false; }
         else if (state.level === 'india') { if (String(p.country).toLowerCase() !== 'india') return false; }
         else if (state.level === 'core') { if (!p.core) return false; }

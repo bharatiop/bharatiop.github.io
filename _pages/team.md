@@ -86,7 +86,7 @@ permalink: /team/
       </div>
       <h3>Subha Mitra</h3>
       <div class="role">Ph.D. Student<br>Joined August 2026<br>M.Sc., University of Calcutta</div>
-      <span class="tag">Ph.D. researcher</span>
+      <span class="tag">Δ-isobars &amp; Neutrino Opacities</span>
     </div>
 
   </div>
@@ -106,9 +106,9 @@ permalink: /team/
         <img src="{{ site.url }}{{ site.baseurl }}/images/teampic/sayantan_pic.png" alt="Sayantan Ghosh"
              onerror="this.parentElement.classList.add('initials');this.parentElement.textContent='SG';this.remove()">
       </div>
-      <h3>Sayantan Ghosh</h3>
+      <h3>Dr. Sayantan Ghosh</h3>
       <div class="role">Ph.D. · July 2022 – October 2026 (defended 5 Oct 2026)</div>
-      <span class="tag">Quasinormal Modes</span>
+      <span class="tag">NS Oscillations &amp; Curvature</span>
       <div class="team-links mt-4">
         <a href="https://sites.google.com/view/sayantanns" class="tag" target="_blank" rel="noopener">Homepage ↗</a>
         <a href="https://arxiv.org/search/?searchtype=author&query=Ghosh+Sayantan" class="tag" target="_blank" rel="noopener">arXiv ↗</a>
@@ -126,10 +126,10 @@ permalink: /team/
         <img src="{{ site.url }}{{ site.baseurl }}/images/teampic/pinku_pic.png" alt="Pinku Routaray"
              onerror="this.parentElement.classList.add('initials');this.parentElement.textContent='PR';this.remove()">
       </div>
-      <h3>Pinku Routaray</h3>
+      <h3>Dr. Pinku Routaray</h3>
       <div class="role">Ph.D. · 2021–2026 (defended 2026)</div>
       <span class="tag">Dark Matter in NSs</span>
-      <div style="margin-top:4px;"><span class="tag tag-green" style="font-size:11px;">→ PhD completed; seeking postdoc positions</span></div>
+      <div style="margin-top:4px;"><span class="tag tag-green" style="font-size:11px;">→ Postdoc, Kavli Institute for Astronomy &amp; Astrophysics, China</span></div>
       <div class="team-links mt-4">
         <a href="https://scholar.google.com/citations?user=d1j-L6cAAAAJ&amp;hl=en" class="tag" target="_blank" rel="noopener">Scholar ↗</a>
         <a href="https://arxiv.org/search/?searchtype=author&amp;query=Routaray+Pinku" class="tag" target="_blank" rel="noopener">arXiv ↗</a>

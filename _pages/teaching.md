@@ -153,46 +153,46 @@ permalink: /teaching/
 
   <!-- INVITED TALKS -->
   <div class="section-header" id="talks">
-    <span class="eyebrow">Outreach &amp; Schools</span>
-    <h2 class="section-title">Invited talks &amp; lectures</h2>
+    <span class="eyebrow">Talks</span>
+    <h2 class="section-title">Invited talks</h2>
   </div>
 
   <ol class="tch-talks">
     <li>
-      <span class="tch-year">2024</span>
-      <div><span class="tch-kind">Resource person</span>
-        <p><em>DAE-BRNS National Symposium on Nuclear Physics</em>, NIT Rourkela.<br>
-        Talk: <em>“Neutron Star Oscillations as Probes of Dense Matter.”</em></p></div>
-    </li>
-    <li>
-      <span class="tch-year">2023</span>
-      <div><span class="tch-kind">Invited lecture</span>
-        <p><em>DAE Symposium on Nuclear Physics</em>, BHU Varanasi.<br>
-        Talk: <em>“Dark Matter Admixed Neutron Stars: Universal Relations and GW Constraints.”</em></p></div>
-    </li>
-    <li>
-      <span class="tch-year">2022</span>
-      <div><span class="tch-kind">Resource person</span>
-        <p><em>SERB School on Nuclear Astrophysics</em>, NIT Rourkela.<br>
-        Lectures on the nuclear equation of state and relativistic mean-field theory.</p></div>
-    </li>
-    <li>
-      <span class="tch-year">2022</span>
-      <div><span class="tch-kind">Invited seminar</span>
-        <p><em>Physical Research Laboratory (PRL)</em>, Ahmedabad.<br>
-        Talk: <em>“Equation of State of Neutron Stars and Multi-Messenger Astrophysics.”</em></p></div>
-    </li>
-    <li>
-      <span class="tch-year">2021</span>
+      <span class="tch-year">2020</span>
       <div><span class="tch-kind">Invited talk</span>
-        <p><em>Workshop on Gravitational Waves and Multi-Messenger Astrophysics</em>, IUCAA Pune.<br>
-        Talk: <em>“Constraints on Nuclear Matter from GW170817 and Universal Relations.”</em></p></div>
+        <p><em>Physical Research Laboratory, Ahmedabad (27 Feb 2020).</em><br>
+        Talk: <em>“Constraints on the moment of inertia of neutron stars/pulsars from GW170817.”</em></p></div>
     </li>
     <li>
-      <span class="tch-year">2021</span>
-      <div><span class="tch-kind">Online lecture</span>
-        <p><em>ICTS Summer School on Gravitational Wave Astronomy.</em><br>
-        Topic: <em>“Neutron Star EoS and Tidal Deformability.”</em></p></div>
+      <span class="tch-year">2019</span>
+      <div><span class="tch-kind">Invited talk</span>
+        <p><em>Kyungpook National University, Daegu, South Korea (24 Sep 2019).</em><br>
+        Talk: <em>“Relativistic models (G3 and IOPB-I) of the neutron-star matter equation of state.”</em></p></div>
+    </li>
+    <li>
+      <span class="tch-year">2019</span>
+      <div><span class="tch-kind">Invited talk</span>
+        <p><em>Sado2019 — 5th Workshop on Many-Body Correlations in Microscopic Nuclear Models, Niigata, Japan (5–6 Sep 2019).</em><br>
+        Talk: <em>“Neutron star astrophysics from gravitational waves and nuclear theory.”</em></p></div>
+    </li>
+    <li>
+      <span class="tch-year">2019</span>
+      <div><span class="tch-kind">Invited seminar</span>
+        <p><em>Center for Computational Sciences, University of Tsukuba, Japan.</em><br>
+        Talk: <em>“Implications of nuclear interaction for nuclear structure and astrophysics within the relativistic mean-field model.”</em></p></div>
+    </li>
+    <li>
+      <span class="tch-year">—</span>
+      <div><span class="tch-kind">Invited talk</span>
+        <p><em>Tsukuba-CCS Workshop on “Microscopic Theories of Nuclear Structure and Dynamics”, University of Tsukuba, Japan.</em><br>
+        Talk: <em>“New relativistic effective interaction for finite nuclei, infinite nuclear matter and neutron stars.”</em></p></div>
+    </li>
+    <li>
+      <span class="tch-year">—</span>
+      <div><span class="tch-kind">Invited talk</span>
+        <p><em>International Centre for Theoretical Sciences (ICTS-TIFR), Bengaluru.</em><br>
+        Talk: <em>“New relativistic effective interaction for finite nuclei, infinite nuclear matter and neutron stars.”</em></p></div>
     </li>
   </ol>
 

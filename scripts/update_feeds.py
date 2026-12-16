@@ -24,8 +24,9 @@ CONF_RELEVANT = re.compile(r"neutron|compact (object|star)|dense|nuclear|gravita
                            r"Einstein Telescope|cosmic explorer|kilonova|supernova|magnetar|quark", re.I)
 CORE_FIELD = re.compile(r"neutron[ -]stars?|dense (nuclear )?matter|equation[ -]of[ -]state|nuclear astrophysics|"
                         r"compact[ -]stars?|pulsar|hyperon|quark matter|asteroseismology", re.I)
-JOB_RELEVANT = re.compile(r"neutron|compact (object|star)|dense|nuclear (astro|theory)|gravitational[ -]wave|"
-                          r"multi-?messenger|pulsar|equation of state|dark matter|relativ|astrophys|kilonova|supernova|\bGW\b", re.I)
+JOB_RELEVANT = re.compile(r"neutron[ -]star|compact (object|star)|dense (nuclear |baryonic )?matter|nuclear astrophysics|"
+                          r"gravitational[ -]wave|multi-?messenger|pulsar|equation[ -]of[ -]state|dark matter|kilonova|supernova|\bGW\b", re.I)
+JOB_EXCLUDE = re.compile(r"lattice qcd|string theory|holograph|amplitudes|swampland|collider phenomenology", re.I)
 PAPER_RELEVANT = re.compile(r"neutron|compact (star|object)|pulsar|dense (nuclear |baryonic )?matter|equation of state|hyperon|"
                             r"quark|quarkyonic|tidal deformab|f-mode|quasinormal|magnetar|kilonova|binary neutron|nuclear matter|"
                             r"symmetry energy|dark matter.*(star|stellar)|admixed", re.I)
@@ -126,6 +127,8 @@ def fetch_jobs(today):
             desc = strip_tags(m.get("description") or "")
             text = f"{title} {desc} {' '.join(m.get('arxiv_categories') or [])}"
             if not level or not title or not JOB_RELEVANT.search(text):
+                continue
+            if JOB_EXCLUDE.search(title) and not CORE_FIELD.search(text):
                 continue
             deadline = (m.get("deadline_date") or "")[:10]
             if deadline and deadline < today:

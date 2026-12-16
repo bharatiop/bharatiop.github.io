@@ -31,12 +31,13 @@ permalink: /
 
       <div class="hero-meta">
         <div class="hero-meta-item">
-          <div class="hero-meta-num">50<span>+</span></div>
-          <div class="hero-meta-label">Publications</div>
+          {% assign bk_papers = site.data.papers | where: "bk", true %}
+          <div class="hero-meta-num">{{ bk_papers.size }}</div>
+          <div class="hero-meta-label">Papers</div>
         </div>
         <div class="hero-meta-item">
-          <div class="hero-meta-num">1.9<span>k+</span></div>
-          <div class="hero-meta-label">Citations</div>
+          <div class="hero-meta-num">1.7<span>k+</span></div>
+          <div class="hero-meta-label">Citations (INSPIRE)</div>
         </div>
         <div class="hero-meta-item">
           <div class="hero-meta-num">2</div>
@@ -49,8 +50,19 @@ permalink: /
       </div>
     </div>
 
-    <aside class="hero-watch" aria-label="Rourkela time and calendar">
-      {% include datetime-widget.html %}
+    <aside class="hero-watch" aria-label="Latest papers from the lab">
+      <div class="hero-latest">
+        <div class="hero-latest-head">Latest from the lab</div>
+        <ul>
+          {% for p in site.data.papers limit: 3 %}
+          <li>
+            <span class="hl-year">{{ p.year }}{% if p.preprint %} · preprint{% endif %}</span>
+            <a href="{% if p.doi != "" %}https://doi.org/{{ p.doi }}{% else %}https://arxiv.org/abs/{{ p.arxiv }}{% endif %}" target="_blank" rel="noopener">{{ p.title }}</a>
+          </li>
+          {% endfor %}
+        </ul>
+        <a class="hero-latest-more" href="{{ site.url }}{{ site.baseurl }}/publications/">All papers →</a>
+      </div>
     </aside>
   </div>
 
@@ -167,14 +179,29 @@ permalink: /
           <span class="eyebrow">Lab updates</span>
           <h2 class="section-title">News</h2>
         </div>
-        <a href="{{ site.url }}{{ site.baseurl }}/allnews.html" class="btn btn-outline btn-sm">All news →</a>
+        <a href="{{ site.url }}{{ site.baseurl }}/allnews/" class="btn btn-outline btn-sm">All news →</a>
       </div>
       <div class="news-list">
         <div class="news-item">
+          <span class="news-date">Dec 2026</span>
+          <p class="news-text">
+            New preprint: the coldest known neutron star bounds the flux of grand-unified
+            magnetic monopoles — <a href="https://arxiv.org/abs/2612.10460" target="_blank" rel="noopener">arXiv:2612.10460 ↗</a>
+          </p>
+        </div>
+        <div class="news-item">
+          <span class="news-date">Sep–Nov 2026</span>
+          <p class="news-text">
+            Seven new preprints from the group on g-modes, dark-matter limits, Δ-isobars,
+            axion-like particles and baryon-number violation in neutron stars —
+            <a href="{{ site.url }}{{ site.baseurl }}/publications/">see Publications</a>.
+          </p>
+        </div>
+        <div class="news-item">
           <span class="news-date">5 Oct 2026</span>
           <p class="news-text">
-            <strong>Sayantan Ghosh defends his PhD thesis</strong>. He joined the lab in
-            July 2022 and worked on quasinormal modes of neutron stars.
+            <strong>Dr. Sayantan Ghosh defends his PhD thesis</strong>. He joined the lab in
+            July 2022 and worked on neutron-star oscillations, radial stability and spacetime curvature.
           </p>
         </div>
         <div class="news-item">
@@ -190,13 +217,6 @@ permalink: /
             <strong>Pinku Routaray defends his PhD</strong> on “Dark Matter Effects on Neutron
             Star Structure and Observables”, and moves to the Kavli Institute for Astronomy
             and Astrophysics, China, as a postdoctoral fellow.
-          </p>
-        </div>
-        <div class="news-item">
-          <span class="news-date">Feb 2026</span>
-          <p class="news-text">
-            New paper on spacetime curvature as a probe of exotic core phases in modified
-            gravity — <a href="https://doi.org/10.1103/rjzl-pcr4" target="_blank" rel="noopener">Phys. Rev. D 113, 024070 ↗</a>
           </p>
         </div>
 
@@ -263,22 +283,23 @@ permalink: /
     <div class="openings-grid" data-stagger>
       <div class="opening-card">
         <span class="opening-type">PhD</span>
-        <h4>PhD Fellowship — DST WISE</h4>
+        <h4>PhD at NIT Rourkela</h4>
         <p>
           Projects in neutron-star asteroseismology, dark-matter admixed stars, and
-          multi-messenger constraints on the equation of state.
+          multi-messenger constraints on the equation of state. Funding through
+          CSIR/UGC-NET JRF, DST-INSPIRE, PMRF or an institute fellowship.
         </p>
-        <a href="https://onlinedst.gov.in/Projectproposalformat.aspx" target="_blank" rel="noopener">Apply via DST WISE →</a>
+        <a href="{{ site.url }}{{ site.baseurl }}/vacancies">PhD routes &amp; eligibility →</a>
       </div>
 
       <div class="opening-card">
         <span class="opening-type">Postdoc</span>
-        <h4>SERB National Postdoctoral Fellowship</h4>
+        <h4>ANRF National Postdoctoral Fellowship (N-PDF)</h4>
         <p>
           Postdoctoral work in nuclear astrophysics, gravitational-wave oscillation modes,
           or EoS inference from LIGO and NICER data.
         </p>
-        <a href="https://serbonline.in/SERB/npdf" target="_blank" rel="noopener">Apply via SERB →</a>
+        <a href="https://anrfonline.in/ANRF/npdf" target="_blank" rel="noopener">Apply via ANRF →</a>
       </div>
 
       <div class="opening-card">
@@ -306,8 +327,8 @@ permalink: /
     <span class="eyebrow">Open science</span>
     <h2 class="section-title">Codes &amp; tools</h2>
     <p class="section-lead">
-      General-relativistic structure and oscillation codes used in the lab.
-      Repositories live under the lab GitHub.
+      Public code from the lab, plus the in-house structure and oscillation solvers
+      behind our papers (shared on request).
     </p>
   </div>
 
@@ -316,7 +337,7 @@ permalink: /
     <article class="code-card">
       <h3>{{ code.title }}</h3>
       <p>{{ code.body }}</p>
-      <a href="{{ code.url }}" target="_blank" rel="noopener">GitHub ↗</a>
+      <a href="{{ code.url }}" target="_blank" rel="noopener">{{ code.label | default: "GitHub ↗" }}</a>
     </article>
     {% endfor %}
   </div>
@@ -344,7 +365,7 @@ permalink: /
           <a href="mailto:kumarbh@nitrkl.ac.in">kumarbh@nitrkl.ac.in</a>
         </p>
         <p class="contact-links">
-          <a href="https://shorturl.at/hxMY5" target="_blank" rel="noopener">Campus map ↗</a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Department+of+Physics+and+Astronomy+NIT+Rourkela" target="_blank" rel="noopener">Campus map ↗</a>
           <a href="https://scholar.google.com/citations?user=4498IKgAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar ↗</a>
           <a href="https://website.nitrkl.ac.in/PH/FacultyDetails/kumarbh" target="_blank" rel="noopener">Faculty page ↗</a>
         </p>
@@ -357,6 +378,7 @@ permalink: /
           <a href="https://website.nitrkl.ac.in/PH/" target="_blank" rel="noopener">Department of Physics and Astronomy</a>
           at NIT Rourkela. The work is supported by the
           <a href="https://www.serbonline.in/" target="_blank" rel="noopener">Science and Engineering Research Board (SERB)</a>,
+          now part of the <a href="https://anrfonline.in/" target="_blank" rel="noopener">Anusandhan National Research Foundation (ANRF)</a>,
           Government of India.
         </p>
         <div class="footer-logos" style="filter:none;margin-top:1.25rem;">
