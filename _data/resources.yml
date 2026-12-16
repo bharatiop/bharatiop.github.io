@@ -1,0 +1,73 @@
+# ==========================================================================
+# Student resources (page: /resources/). Edit freely — the page is built
+# from this file. Every link here was checked in December 2026.
+# kind: book | review | code | data | tool
+# ==========================================================================
+
+books:
+  - group: "Neutron stars & compact objects"
+    items:
+      - { title: "Black Holes, White Dwarfs, and Neutron Stars", by: "S. L. Shapiro & S. A. Teukolsky", pub: "Wiley, 1983", note: "The classic first book. Chapters on degenerate matter and the TOV equation." }
+      - { title: "Compact Stars: Nuclear Physics, Particle Physics and General Relativity", by: "N. K. Glendenning", pub: "Springer, 2nd ed. 2000", note: "Relativistic mean-field theory, hyperons and quark matter in stars." }
+      - { title: "Neutron Stars 1: Equation of State and Structure", by: "P. Haensel, A. Y. Potekhin & D. G. Yakovlev", pub: "Springer, 2007", note: "The reference for crust and core physics." }
+  - group: "General relativity & gravitational waves"
+    items:
+      - { title: "A First Course in General Relativity", by: "B. F. Schutz", pub: "Cambridge University Press", note: "Start here if GR is new to you." }
+      - { title: "Gravity: An Introduction to Einstein's General Relativity", by: "J. B. Hartle", pub: "Addison-Wesley, 2003", note: "Physics-first; good chapter on relativistic stars." }
+      - { title: "Gravitational Waves, Vol. 1: Theory and Experiments", by: "M. Maggiore", pub: "Oxford University Press, 2007", note: "" }
+      - { title: "Gravitational-Wave Astronomy: Exploring the Dark Side of the Universe", by: "N. Andersson", pub: "Oxford University Press, 2019", note: "Includes stellar oscillations and mode physics." }
+      - { title: "Relativistic Hydrodynamics", by: "L. Rezzolla & O. Zanotti", pub: "Oxford University Press, 2013", note: "" }
+  - group: "Nuclear physics & many-body theory"
+    items:
+      - { title: "Introductory Nuclear Physics", by: "K. S. Krane", pub: "Wiley", note: "Undergraduate refresher." }
+      - { title: "Theoretical Nuclear and Subnuclear Physics", by: "J. D. Walecka", pub: "World Scientific", note: "Includes the σ–ω (Walecka) model behind RMF theory." }
+      - { title: "The Nuclear Many-Body Problem", by: "P. Ring & P. Schuck", pub: "Springer", note: "" }
+      - { title: "Nuclear Physics of Stars", by: "C. Iliadis", pub: "Wiley-VCH", note: "" }
+  - group: "Numerical methods"
+    items:
+      - { title: "Numerical Recipes: The Art of Scientific Computing", by: "W. H. Press et al.", pub: "Cambridge University Press", note: "ODE integrators, root-finding, interpolation." }
+      - { title: "Computational Physics", by: "M. Newman", pub: "CreateSpace, 2013", note: "Python-based; good for first projects." }
+
+reviews:
+  - { title: "The physics of neutron stars", by: "J. M. Lattimer & M. Prakash", ref: "Science (2004)", arxiv: "astro-ph/0405262", note: "Read first." }
+  - { title: "Masses, radii, and the equation of state of neutron stars", by: "F. Özel & P. Freire", ref: "Ann. Rev. Astron. Astrophys. (2016)", arxiv: "1603.02698" }
+  - { title: "The equation of state of hot, dense matter and neutron stars", by: "J. M. Lattimer & M. Prakash", ref: "Phys. Rep. (2016)", arxiv: "1512.07820" }
+  - { title: "Equations of state for supernovae and compact stars", by: "M. Oertel, M. Hempel, T. Klähn & S. Typel", ref: "Rev. Mod. Phys. (2017)", arxiv: "1610.03361" }
+  - { title: "From hadrons to quarks in neutron stars: a review", by: "G. Baym et al.", ref: "Rep. Prog. Phys. (2018)", arxiv: "1707.04966" }
+  - { title: "Quasi-normal modes of stars and black holes", by: "K. D. Kokkotas & B. G. Schmidt", ref: "Living Rev. Relativ. (1999)", arxiv: "gr-qc/9909058" }
+  - { title: "Binary neutron-star mergers: a review of Einstein's richest laboratory", by: "L. Baiotti & L. Rezzolla", ref: "Rep. Prog. Phys. (2017)", arxiv: "1607.03540" }
+  - { title: "Lecture notes on general relativity", by: "S. M. Carroll", ref: "free lecture notes", arxiv: "gr-qc/9712019" }
+
+codes:
+  - { name: "RNS", what: "Rapidly rotating relativistic stars from tabulated EoS (N. Stergioulas).", url: "https://github.com/cgca/rns", tag: "Rotation" }
+  - { name: "LORENE", what: "Spectral-method library for rotating stars and binaries.", url: "https://lorene.obspm.fr/", tag: "Rotation" }
+  - { name: "GYRE", what: "Stellar oscillation code: eigenfrequencies and eigenfunctions of normal modes.", url: "https://github.com/rhdtownsend/gyre", tag: "Oscillations" }
+  - { name: "MESA", what: "Stellar evolution; pairs with GYRE for asteroseismology.", url: "https://docs.mesastar.org/", tag: "Stars" }
+  - { name: "Bilby", what: "Bayesian inference library used for gravitational-wave parameter estimation.", url: "https://github.com/bilby-dev/bilby", tag: "Inference" }
+  - { name: "NMMA", what: "Joint gravitational-wave + electromagnetic inference of the nuclear EoS.", url: "https://github.com/nuclear-multimessenger-astronomy/nmma", tag: "Inference" }
+  - { name: "PyCBC", what: "Gravitational-wave data analysis and waveform generation.", url: "https://github.com/gwastro/pycbc", tag: "GW data" }
+  - { name: "GWpy", what: "Python package for working with detector strain data.", url: "https://github.com/gwpy/gwpy", tag: "GW data" }
+  - { name: "LALSuite", what: "LIGO Algorithm Library: waveforms (incl. tidal) and core GW tools.", url: "https://git.ligo.org/lscsoft/lalsuite", tag: "GW data" }
+  - { name: "Einstein Toolkit", what: "Open numerical-relativity framework for merger simulations.", url: "https://einsteintoolkit.org/", tag: "Numerical relativity" }
+
+data:
+  - { name: "CompOSE", what: "Database of EoS tables (cold, finite-T, unified crust–core) in a common format.", url: "https://compose.obspm.fr/" }
+  - { name: "stellarcollapse.org EoS tables", what: "Finite-temperature nuclear EoS tables (LS, Shen, Hempel, SRO, APR) in HDF5.", url: "https://stellarcollapse.org/equationofstate.html" }
+  - { name: "GWOSC", what: "Open strain data and event catalogues from LIGO–Virgo–KAGRA.", url: "https://gwosc.org/" }
+  - { name: "GraceDB", what: "Public low-latency gravitational-wave alerts.", url: "https://gracedb.ligo.org/" }
+  - { name: "NICER PSR J0740+6620 samples (Illinois–Maryland)", what: "Mass–radius posterior samples on Zenodo.", url: "https://zenodo.org/records/10215109" }
+  - { name: "NICER PSR J0740+6620 samples (Amsterdam)", what: "Posterior samples and software, Salmi et al.", url: "https://zenodo.org/records/10519473" }
+  - { name: "ATNF Pulsar Catalogue", what: "Masses, spins, positions for all known pulsars.", url: "https://www.atnf.csiro.au/research/pulsar/psrcat/" }
+  - { name: "Atomic Mass Evaluation (AMDC)", what: "Experimental nuclear masses for fitting RMF models.", url: "https://www-nds.iaea.org/amdc/" }
+  - { name: "IAEA LiveChart of Nuclides", what: "Interactive chart: masses, radii, half-lives.", url: "https://www-nds.iaea.org/livechart/" }
+  - { name: "NNDC", what: "Evaluated nuclear structure and reaction data.", url: "https://www.nndc.bnl.gov/" }
+
+tools:
+  - { name: "arXiv nucl-th (new)", url: "https://arxiv.org/list/nucl-th/new" }
+  - { name: "arXiv astro-ph.HE (new)", url: "https://arxiv.org/list/astro-ph.HE/new" }
+  - { name: "arXiv gr-qc (new)", url: "https://arxiv.org/list/gr-qc/new" }
+  - { name: "INSPIRE-HEP", url: "https://inspirehep.net/" }
+  - { name: "NASA ADS", url: "https://ui.adsabs.harvard.edu/" }
+  - { name: "Overleaf", url: "https://www.overleaf.com/" }
+  - { name: "Zotero", url: "https://www.zotero.org/" }
+  - { name: "Software Carpentry (Python, git, shell)", url: "https://software-carpentry.org/lessons/" }

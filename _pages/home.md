@@ -320,6 +320,25 @@ permalink: /
 </section>
 
 <!-- ═══════════════════════════════════════════════════════════
+     FOR STUDENTS (links into /resources/)
+     ═══════════════════════════════════════════════════════════ -->
+<section class="section" aria-label="Resources for students">
+  <div class="section-header-row reveal">
+    <div>
+      <span class="eyebrow">For students</span>
+      <h2 class="section-title">Resources</h2>
+    </div>
+    <a href="{{ site.url }}{{ site.baseurl }}/resources" class="btn btn-outline btn-sm">All resources →</a>
+  </div>
+  <div class="home-res-grid">
+    <a href="{{ site.url }}{{ site.baseurl }}/resources#start"><b>Start here</b><span>A first-month plan: what to read, what to install, the first calculation.</span></a>
+    <a href="{{ site.url }}{{ site.baseurl }}/resources#reviews"><b>Reading list</b><span>Free review articles and the core textbooks on neutron stars, GR and nuclear theory.</span></a>
+    <a href="{{ site.url }}{{ site.baseurl }}/resources#codes"><b>Codes &amp; data</b><span>RNS, GYRE, Bilby, CompOSE EoS tables, NICER samples, GWOSC strain data.</span></a>
+    <a href="{{ site.url }}{{ site.baseurl }}/resources#units"><b>Live tools</b><span>Gravitational-wave alerts from GraceDB and a unit converter for EoS work.</span></a>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
      CODES
      ═══════════════════════════════════════════════════════════ -->
 <section class="section" aria-label="Codes and tools">
