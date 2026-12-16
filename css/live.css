@@ -528,3 +528,23 @@ a.pr-p-badge.pdf:hover { border-color: var(--accent); color: var(--accent); text
 .home-res-grid span { font-size: 14px; line-height: 1.45; color: var(--ink-3); }
 @media (max-width: 900px) { .home-res-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 520px) { .home-res-grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---- Research page additions ---- */
+.pr-r-lead { max-width: 760px; margin: -6px 0 18px; font-size: 16.5px; line-height: 1.6; color: var(--soft); }
+.pr-r-stats { display: flex; flex-wrap: wrap; gap: 10px 34px; margin: 0 0 22px; }
+.pr-r-stats div { display: flex; align-items: baseline; gap: 8px; }
+.pr-r-stats b { font-family: var(--head); font-weight: 600; font-size: 30px; color: var(--accent2); }
+.pr-r-stats span { font-size: 14px; color: var(--muted); }
+.pr-r-new { align-self: flex-start; display: inline-block; margin: 2px 0 6px; padding: 2px 10px; border-radius: 999px; background: var(--accent2); color: #fff; font-size: 12px; font-weight: 700; }
+.pr-r-all { display: inline-block; margin-top: 8px; font-size: 13.5px; font-weight: 700; color: var(--accent); text-decoration: none; }
+.pr-r-all:hover { text-decoration: underline; }
+.pr-r-h2 { margin: 0; font-family: var(--head); font-weight: 600; font-size: 28px; color: var(--text); }
+.pr-r-band { border-top: 1px solid var(--line); }
+.pr-r-methods { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.pr-r-methods div, .pr-r-box { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 18px; }
+.pr-r-methods h3, .pr-r-box h3 { margin: 0 0 8px; font-family: var(--head); font-weight: 600; font-size: 18px; color: var(--text); }
+.pr-r-methods p, .pr-r-box p { margin: 0 0 6px; font-size: 14.5px; line-height: 1.55; color: var(--soft); }
+.pr-r-note { margin-top: 14px; font-size: 14px; color: var(--muted); }
+.pr-r-two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; padding-bottom: 24px; }
+.pr-r-box .pr-r-eyebrow { margin-bottom: 6px; }
+@media (max-width: 760px) { .pr-r-methods, .pr-r-two { grid-template-columns: minmax(0, 1fr); } }

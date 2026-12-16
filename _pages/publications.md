@@ -119,6 +119,8 @@ permalink: /publications/
     var b = e.target.closest('button[data-f]'); if (!b) return;
     state.f = (b.dataset.f !== 'all' && state.f === b.dataset.f) ? 'all' : b.dataset.f; apply();   /* second click clears */
   });
+  var hm = /^#t=([a-z]+)$/.exec(location.hash || '');
+  if (hm && chips.querySelector('button[data-f="' + hm[1] + '"]')) state.f = hm[1];
   document.getElementById('ppSearch').addEventListener('input', function () { state.q = this.value.trim().toLowerCase(); apply(); });
   apply();
 })();

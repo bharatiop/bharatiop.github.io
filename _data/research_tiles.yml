@@ -1,67 +1,109 @@
 # ==========================================================================
-# Research tiles on /research/. One card per topic; `areas` drive the
-# "Main areas" filter chips. Paper links are the ones already on this site.
+# Research tiles on /research/. One card per topic.
+#   areas   - space-separated chip keys (drive the "Main areas" filter)
+#   pubtag  - tag used by the "All papers on this" link (see _data/papers.yml tags)
+#   papers  - 2-4 key papers, newest first; label + venue + url
 # ==========================================================================
 
 - slug: eos
   title: "Equation of state of dense matter"
-  body: "Which relativistic mean-field interactions fitted to nuclei survive two-solar-mass pulsars, NICER and GW170817?"
+  body: "Which relativistic mean-field interactions fitted to nuclei survive two-solar-mass pulsars, NICER and GW170817 — and what do PREX/CREX neutron skins add?"
   areas: "eos mm"
+  pubtag: eos
   papers:
-    - { label: "IOPB-I", venue: "PRC", url: "https://doi.org/10.1103/PhysRevC.97.045806" }
-    - { label: "G3", venue: "NPA", url: "https://doi.org/10.1016/j.nuclphysa.2017.07.001" }
-    - { label: "NITR EoS", venue: "JCAP", url: "https://doi.org/10.1088/1475-7516/2023/10/073" }
+    - { label: "PREX/CREX Bayesian view", venue: "2025", url: "https://doi.org/10.1103/472x-9cxj" }
+    - { label: "NITR EoS", venue: "JCAP 2023", url: "https://doi.org/10.1088/1475-7516/2023/10/073" }
+    - { label: "IOPB-I", venue: "PRC 2018", url: "https://doi.org/10.1103/PhysRevC.97.045806" }
+    - { label: "G3", venue: "NPA 2017", url: "https://doi.org/10.1016/j.nuclphysa.2017.07.001" }
 
 - slug: oscillations
-  title: "f- and p-modes of neutron stars"
-  body: "Do mode frequencies track the symmetry-energy slope and the pressure near saturation, in Cowling and in full general relativity?"
+  title: "f-, p- and g-modes of neutron stars"
+  body: "Mode frequencies as probes of the symmetry energy, the stellar composition and the pressure near saturation, in Cowling and full general relativity."
   areas: "osc gw eos"
+  pubtag: osc
   papers:
-    - { label: "f- and p-modes vs EoS", venue: "PRD", url: "https://doi.org/10.1103/PhysRevD.106.063005" }
+    - { label: "Quarkyonic g-modes", venue: "arXiv 2026", url: "https://arxiv.org/abs/2609.25175" }
+    - { label: "Composition g-modes with DM", venue: "arXiv 2026", url: "https://arxiv.org/abs/2610.10007" }
+    - { label: "f-modes, nonparametric EoS", venue: "2025", url: "https://doi.org/10.1103/5v5y-d3v8" }
+    - { label: "f- and p-modes vs EoS", venue: "PRD 2022", url: "https://doi.org/10.1103/PhysRevD.106.063005" }
 
 - slug: universal-relations
   title: "Universal relations"
   body: "EoS-insensitive links between quasinormal modes, tidal deformability, I-Love-Q and the moment of inertia."
   areas: "osc gw mm"
+  pubtag: gw
   papers:
-    - { label: "GW170817 relations", venue: "PRD", url: "https://doi.org/10.1103/PhysRevD.99.123026" }
-    - { label: "QNM–tidal", venue: "PRD", url: "https://doi.org/10.1103/PhysRevD.104.123002" }
+    - { label: "f-mode universal relations", venue: "GRG 2025", url: "https://doi.org/10.1007/s10714-025-03405-1" }
+    - { label: "QNM–tidal", venue: "PRD 2021", url: "https://doi.org/10.1103/PhysRevD.104.123002" }
+    - { label: "GW170817 relations", venue: "PRD 2019", url: "https://doi.org/10.1103/PhysRevD.99.123026" }
 
 - slug: dark-matter
   title: "Dark-matter admixed neutron stars"
-  body: "How do WIMP and fermionic dark matter, treated as a second fluid, shift mass, radius and tidal deformability?"
+  body: "How does dark matter, as a second fluid or through a mediator, shift mass, radius, tides and rotation — and how much room does the maximum mass leave for it?"
   areas: "dm eos"
+  pubtag: dm
   papers:
-    - { label: "WIMP universal relations", venue: "MNRAS", url: "https://doi.org/10.1093/mnras/stad2628" }
-    - { label: "NITR EoS + WIMP", venue: "JCAP", url: "https://doi.org/10.1088/1475-7516/2023/10/073" }
+    - { label: "Maximum-mass headroom", venue: "arXiv 2026", url: "https://arxiv.org/abs/2610.25240" }
+    - { label: "Asymmetric DM, magnetized NS", venue: "PRD 2025", url: "https://doi.org/10.1103/PhysRevD.111.103045" }
+    - { label: "Static to rotating", venue: "PDU 2025", url: "https://doi.org/10.1016/j.dark.2025.102093" }
+    - { label: "WIMP universal relations", venue: "MNRAS 2023", url: "https://doi.org/10.1093/mnras/stad2628" }
 
 - slug: radial-modes
-  title: "Radial oscillations with dark matter"
-  body: "How do radial-mode frequencies and stability change when the star carries a dark-matter core or halo?"
+  title: "Radial oscillations and stability"
+  body: "When does a star become unstable? Radial modes with dark matter, anisotropy and different sound speeds."
   areas: "dm osc"
+  pubtag: osc
   papers:
-    - { label: "DM radial oscillations", venue: "PRD", url: "https://doi.org/10.1103/PhysRevD.107.103039" }
+    - { label: "Adiabatic sound speeds", venue: "JCAP 2025", url: "https://doi.org/10.1088/1475-7516/2025/09/025" }
+    - { label: "Unstable anisotropic stars", venue: "PRD 2024", url: "https://doi.org/10.1103/PhysRevD.109.123039" }
+    - { label: "DM radial oscillations", venue: "PRD 2023", url: "https://doi.org/10.1103/PhysRevD.107.103039" }
 
 - slug: exotic-matter
-  title: "Hyperons, Δ-baryons and exotic cores"
-  body: "Which hyperon and Δ-baryon compositions still satisfy the two-solar-mass and GW170817 bounds?"
+  title: "Hyperons, Δ-baryons and quarkyonic cores"
+  body: "Which exotic compositions still satisfy the two-solar-mass and GW170817 bounds, and what observable fingerprints do they leave?"
   areas: "exo eos"
+  pubtag: exo
   papers:
-    - { label: "Δ-baryons & f-modes", venue: "JCAP", url: "https://doi.org/10.1088/1475-7516/2024/04/065" }
-    - { label: "Hyperon-star tides", venue: "PRC", url: "https://doi.org/10.1103/PhysRevC.95.015801" }
+    - { label: "Quarkyonic signatures", venue: "arXiv 2025", url: "https://arxiv.org/abs/2510.23405" }
+    - { label: "Δ-baryons & f-modes", venue: "JCAP 2024", url: "https://doi.org/10.1088/1475-7516/2024/04/065" }
+    - { label: "Hyperon-star tides", venue: "PRC 2017", url: "https://doi.org/10.1103/PhysRevC.95.015801" }
 
 - slug: thermal
-  title: "Proto-neutron stars and cooling"
-  body: "How do finite temperature and trapped neutrinos reshape a newborn star, and what do Urca cooling processes say about the symmetry energy?"
+  title: "Proto-neutron stars, mergers and hot matter"
+  body: "Finite temperature, trapped neutrinos, neutrino opacities and bulk viscosity: how hot matter shapes newborn stars and merger remnants."
   areas: "therm exo"
+  pubtag: eos
   papers:
-    - { label: "Proto-NS oscillations", venue: "arXiv", url: "https://arxiv.org/abs/2307.06892" }
-    - { label: "Warm dense matter", venue: "EPJC", url: "https://doi.org/10.1140/epjc/s10052-020-8353-4" }
+    - { label: "Δ-isobars: bulk viscosity", venue: "arXiv 2026", url: "https://arxiv.org/abs/2610.25224" }
+    - { label: "Δ-isobars: neutrino opacities", venue: "arXiv 2026", url: "https://arxiv.org/abs/2610.35156" }
+    - { label: "Proto-NS: entropy & lepton fraction", venue: "NPB 2024", url: "https://doi.org/10.1016/j.nuclphysb.2024.116697" }
+    - { label: "Warm dense matter", venue: "EPJC 2020", url: "https://doi.org/10.1140/epjc/s10052-020-8353-4" }
+
+- slug: modified-gravity
+  title: "Curvature and modified gravity"
+  body: "Spacetime curvature inside the star as a probe of exotic phases, and how energy-momentum-squared and f(R) gravity change the picture."
+  areas: "mg"
+  pubtag: mg
+  papers:
+    - { label: "Curvature & exotic cores", venue: "PRD 2026", url: "https://doi.org/10.1103/rjzl-pcr4" }
+    - { label: "Proto-NS in EMSG", venue: "JHEAp 2026", url: "https://arxiv.org/abs/2602.02069" }
+    - { label: "Trace anomaly in EMSG", venue: "arXiv 2026", url: "https://arxiv.org/abs/2606.20203" }
+
+- slug: new-physics
+  title: "Neutron stars as particle-physics detectors"
+  body: "Using old, cold neutron stars to bound magnetic monopoles, baryon-number violation and axion-like particles."
+  areas: "np dm"
+  pubtag: exo
+  papers:
+    - { label: "GUT monopole flux", venue: "arXiv 2026", url: "https://arxiv.org/abs/2612.10460" }
+    - { label: "Muon-induced B violation", venue: "arXiv 2026", url: "https://arxiv.org/abs/2611.13954" }
+    - { label: "Bound supernova ALPs", venue: "arXiv 2026", url: "https://arxiv.org/abs/2610.39402" }
 
 - slug: multimessenger
   title: "Multi-messenger constraints"
   body: "What can joint gravitational-wave and electromagnetic observations tell us about the EoS, tidal deformability and moment of inertia?"
   areas: "mm gw"
+  pubtag: gw
   papers:
-    - { label: "MOI of J0737−3039A", venue: "ApJL", url: "https://doi.org/10.3847/2041-8213/aaee76" }
-    - { label: "Tides & GW170817", venue: "PRC", url: "https://doi.org/10.1103/PhysRevC.98.035804" }
+    - { label: "MOI of J0737−3039A", venue: "ApJL 2018", url: "https://doi.org/10.3847/2041-8213/aaee76" }
+    - { label: "Tides & GW170817", venue: "PRC 2018", url: "https://doi.org/10.1103/PhysRevC.98.035804" }
