@@ -3,16 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{% if page.title %}{{ page.title }} — {% endif %}NAP Lab · Nuclear Astrophysics @ NIT Rourkela</title>
-  <meta name="theme-color" content="#b31d0f">
+  <title>{% if page.permalink == '/' %}NAP Lab · Nuclear Astrophysics @ NIT Rourkela{% elsif page.title %}{{ page.title }} — NAP Lab · NIT Rourkela{% else %}NAP Lab · Nuclear Astrophysics @ NIT Rourkela{% endif %}</title>
+  <meta name="theme-color" content="#04060c">
+  <meta name="color-scheme" content="light">
 
   <!-- Social preview -->
   <meta property="og:image" content="{{ site.url }}{{ site.baseurl }}/images/papers/gw_fmode.png">
+  <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" href="{{ site.url }}{{ site.baseurl }}/favicon.ico">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=PT+Sans:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <!-- Self-hosted fonts (see css/main.css @font-face) -->
+  <link rel="preload" href="{{ site.url }}{{ site.baseurl }}/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ site.url }}{{ site.baseurl }}/fonts/dm-serif-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{{ site.url }}{{ site.baseurl }}/css/main.css">
   <link rel="stylesheet" href="{{ site.url }}{{ site.baseurl }}/css/live.css">
   {% seo title=false %}

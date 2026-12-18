@@ -65,11 +65,6 @@ permalink: /
       </div>
     </aside>
   </div>
-
-  <div class="scroll-cue" aria-hidden="true">
-    <span>Scroll</span>
-    <span class="scroll-cue-line"></span>
-  </div>
 </section>
 
 <!-- ═══════════════════════════════════════════════════════════
@@ -174,7 +169,7 @@ permalink: /
      ═══════════════════════════════════════════════════════════ -->
 <section class="section" aria-label="News">
   <div class="reveal">
-      <div class="section-header-row" style="margin-bottom:2rem;">
+      <div class="section-header-row">
         <div>
           <span class="eyebrow">Lab updates</span>
           <h2 class="section-title">News</h2>
@@ -268,7 +263,7 @@ permalink: /
 <!-- ═══════════════════════════════════════════════════════════
      JOIN THE LAB
      ═══════════════════════════════════════════════════════════ -->
-<section class="band" aria-label="Open positions">
+<section class="band-dark" id="join" aria-label="Join the lab">
   <div class="section">
     <div class="section-header reveal">
       <span class="eyebrow">Opportunities</span>
@@ -341,7 +336,8 @@ permalink: /
 <!-- ═══════════════════════════════════════════════════════════
      CODES
      ═══════════════════════════════════════════════════════════ -->
-<section class="section" aria-label="Codes and tools">
+<section class="band" aria-label="Codes and tools">
+  <div class="section">
   <div class="section-header reveal">
     <span class="eyebrow">Open science</span>
     <h2 class="section-title">Codes &amp; tools</h2>
@@ -360,12 +356,13 @@ permalink: /
     </article>
     {% endfor %}
   </div>
+  </div>
 </section>
 
 <!-- ═══════════════════════════════════════════════════════════
      CONTACT
      ═══════════════════════════════════════════════════════════ -->
-<section class="band" id="contact" aria-label="Contact">
+<section class="band-paper" id="contact" aria-label="Contact">
   <div class="section">
     <div class="section-header reveal">
       <span class="eyebrow">Find us</span>
@@ -400,11 +397,9 @@ permalink: /
           now part of the <a href="https://anrfonline.in/" target="_blank" rel="noopener">Anusandhan National Research Foundation (ANRF)</a>,
           Government of India.
         </p>
-        <div class="footer-logos" style="filter:none;margin-top:1.25rem;">
-          <img src="{{ site.url }}{{ site.baseurl }}/images/logopic/nitrlogo.svg" alt="NIT Rourkela"
-               style="height:52px;opacity:1;filter:none;" onerror="this.style.display='none'">
-          <img src="{{ site.url }}{{ site.baseurl }}/images/logopic/serblogo.png" alt="SERB"
-               style="height:46px;opacity:1;filter:none;" onerror="this.style.display='none'">
+        <div class="contact-logos">
+          <img src="{{ site.url }}{{ site.baseurl }}/images/logopic/nitrlogo.svg" alt="NIT Rourkela" loading="lazy" onerror="this.style.display='none'">
+          <img src="{{ site.url }}{{ site.baseurl }}/images/logopic/serblogo.png" alt="SERB" loading="lazy" onerror="this.style.display='none'">
         </div>
       </div>
     </div>

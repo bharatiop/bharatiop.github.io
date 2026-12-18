@@ -6,9 +6,6 @@ sitemap: true
 permalink: /publications/
 ---
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Literata:wght@600&display=swap">
 
 {% assign all_bk = site.data.papers | where: "bk", true %}
 {% assign pubd = all_bk | where: "preprint", false %}

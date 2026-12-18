@@ -9,15 +9,19 @@ The site is Jekyll on GitHub Pages. Routes, YAML in `_data/`, and scientific cop
 | Surface | Where | Tokens |
 |---|---|---|
 | **Night** | Sticky nav, homepage hero, join band, footer | `--void #04060c`, `--deep #070b16`, `--panel #101828` |
-| **Paper** | Inner pages and reading sections | `--paper #fbfcfe`, `--ink #0a1020` |
+| **Paper** | Inner pages and reading sections | `--paper #fbfcfe`, `--paper-2 #f3f6fb`, `--ink #0a1020` |
 
-- Accent **plasma** `#45d8ec` — at most ~8% of the UI (logo dot, Vacancies button, hero overline, focus rings).
-- **Fusion** `#e8a03a` — one highlight per viewport (hero emphasis, calendar “today”, join-band eyebrow).
-- Type: **DM Serif Display** for H1/H2; **Inter** 17–18px / 1.65 for body.
-- Body text is never cyan. Links on paper use `--link #0a5c6e` (WCAG AA on `--paper`).
-- No purple gradients, particle-JS, or stock galaxy heroes.
+- **Accent on night: cyan** `--cyan #45d8ec` (logo dot, hero eyebrow, Vacancies button, focus rings, primary buttons on dark).
+- **Accent on paper: deep teal** `--plasma #0a5c6e` (= `--link`). Cyan is never used on paper: it fails contrast. Body text is never an accent colour.
+- **Fusion** `#e8a03a` (`--fusion-deep #8f5300` for small text on paper) — one highlight per viewport: hero emphasis, calendar "today", join-band eyebrow. Level badges and card rules on paper use ink/teal/slate, not amber.
+- Type: **DM Serif Display** (single weight, 400) for H1–H3; **Inter** variable, 17px / 1.65 for body. Both are **self-hosted** in `/fonts` (`@font-face` at the top of `css/main.css`) so pages make no third-party font requests. Never set `font-weight: 700` on a `--display` element: the face has one weight and the browser would fake-bold it.
+- Radii 4 / 6 / 10 / 14 / 20 px (`--r-xs` … `--r-xl`). Buttons are sentence case, 10px radius.
+- Contrast (WCAG AA, checked): ink-3 on paper 6.1:1, link on paper 7.4:1, on-dark-3 on void 7.3:1, void on cyan 11.8:1.
+- No purple gradients, particle-JS, or stock galaxy heroes. The hero background is two faint radial glows only.
 
-Tokens live in `css/main.css` under `:root`. Inner pages still use older names (`--text-muted`, `--accent-mid`, `--border`, `--serif`); those are aliases of the new tokens. Prefer the new names in new markup.
+Tokens live in `css/main.css` under `:root`. Inner pages still use older names (`--text-muted`, `--accent-mid`, `--border`, `--serif`); those are aliases of the new tokens. Prefer the new names in new markup. `/research/`, `/publications/` and `/resources/` use scoped `--bg/--card/--accent…` tokens in `css/live.css` (`.pr-r`, `.pr-p`); they are set to the same palette, change them together.
+
+**Header gotcha:** the header's blur is on `.site-header::before`, not on the header. A `backdrop-filter` on the header would trap the fixed-position mobile menu inside the 64px bar.
 
 ## File map
 
@@ -49,13 +53,15 @@ _pages/                All public routes
   vacancies.md         /vacancies/
   allnews.md           /allnews/
 css/main.css           Design system (do not compile css/main.scss over this)
+css/live.css           Live widgets + research/publications/resources page styles
+fonts/                 Self-hosted Inter (variable) + DM Serif Display woff2
 ```
 
-Homepage order: night hero (IST clock, then H1) → what we do → four questions → people → news → live Field Intelligence (INSPIRE) → join → codes → contact.
+Homepage order: night hero (H1 + latest papers) → what we do → people → news → live Field Intelligence (INSPIRE) → conferences → positions → **night join band** → resources → codes → contact → night footer. Bands alternate paper / paper-2 so sections read as separate blocks.
 
 Selected paper figures live on `/publications/`, not the homepage. Field Intelligence is fetched in the browser from INSPIRE HEP (`js/field-intel.js`); it is not a hand-edited list.
 
-Nav: Research · Team · Publications · Events · Teaching · **Vacancies**.
+Nav (one bar): Research · People · Publications · Events · Teaching · Resources · Contact · **Vacancies** (outlined button). Collapses to a full-screen menu below 980px.
 
 ## Add a paper
 
