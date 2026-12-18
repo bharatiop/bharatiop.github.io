@@ -245,7 +245,7 @@
     var d = new Date(Date.now() - days * 864e5).toISOString().slice(0, 10);
     var f = issns.map(function (i) { return 'issn:' + i; }).concat(['from-pub-date:' + d, 'type:journal-article']).join(',');
     return 'https://api.crossref.org/works?rows=' + rows + '&query.title=' + encodeURIComponent(query) +
-      '&filter=' + f +
+      '&filter=' + f + '&sort=published&order=desc' +
       '&select=DOI,title,author,container-title,short-container-title,issued,published,volume,issue,page,article-number,URL';
   }
 

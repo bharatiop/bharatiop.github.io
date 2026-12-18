@@ -78,7 +78,7 @@ def crossref(issns, days=150):
     found, seen = [], set()
     for q in TITLE_QUERIES:
         url = ("https://api.crossref.org/works?rows=40&query.title=" + urllib.parse.quote(q) +
-               "&filter=" + flt + "&select=DOI,title,author,container-title,short-container-title,issued,published,volume,page,article-number,URL")
+               "&filter=" + flt + "&sort=published&order=desc&select=DOI,title,author,container-title,short-container-title,issued,published,volume,page,article-number,URL")
         for it in json.loads(get(url)).get("message", {}).get("items", []):
             title = re.sub(r"<[^>]+>|\s+", " ", (it.get("title") or [""])[0]).strip()
             if not title or not RELEVANT.search(title) or it.get("DOI") in seen: continue

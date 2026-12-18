@@ -1,10 +1,14 @@
-/* Live Field Intelligence — INSPIRE HEP (CORS-open). No invented papers. */
+/* Live Field Intelligence — arXiv API (newest first) + INSPIRE HEP + daily snapshot. No invented papers. */
 (function () {
   var PAPER_Q = '("neutron star" OR "neutron stars") AND ("equation of state" OR "tidal deformability" OR "dark matter" OR "f-mode" OR "gravitational waves" OR hyperon OR quarkyonic)';
   var CONF_Q = 'gravitational waves OR neutron stars';
   var PAPER_URL = 'https://inspirehep.net/api/literature?sort=mostrecent&size=16&q=' + encodeURIComponent(PAPER_Q);
   var CONF_URL = 'https://inspirehep.net/api/conferences?sort=datedesc&size=40&q=' + encodeURIComponent(CONF_Q);
   var MUST_NS = /neutron\s*stars?|compact\s*stars?|pulsar/i;
+  var ARXIV_URL = 'https://export.arxiv.org/api/query?search_query=' +
+    encodeURIComponent('(cat:astro-ph.HE OR cat:nucl-th OR cat:gr-qc OR cat:nucl-ex) AND ' +
+      '(abs:"neutron star" OR abs:"neutron stars" OR abs:"dense matter" OR abs:"compact star" OR abs:"tidal deformability" OR abs:"hyperon")') +
+    '&sortBy=submittedDate&sortOrder=descending&max_results=40';
 
   var grid = document.getElementById('fieldNewsGrid');
   var confList = document.getElementById('fieldConfList');
@@ -151,30 +155,56 @@
   function mergeLatest(lists) {
     var seen = {}, out = [];
     lists.forEach(function (l) { (l || []).forEach(function (p) {
-      var k = p.href || p.title; if (seen[k]) return; seen[k] = 1; out.push(p);
+      var k = (p.href || p.title).replace(/v\d+$/, ''); if (seen[k]) return; seen[k] = 1; out.push(p);
     }); });
     out.sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; });
     return out.slice(0, 6);
   }
 
+  function parseArxiv(xmlText) {
+    var doc = new DOMParser().parseFromString(xmlText, 'application/xml');
+    var out = [];
+    Array.prototype.forEach.call(doc.getElementsByTagName('entry'), function (e) {
+      function tx(tag) { var n = e.getElementsByTagName(tag)[0]; return n ? n.textContent.replace(/\s+/g, ' ').trim() : ''; }
+      var title = tx('title'), abs = tx('summary');
+      var id = tx('id').split('/abs/').pop().replace(/v\d+$/, '');
+      if (!title || !id || !MUST_NS.test(title + ' ' + abs)) return;
+      out.push({ title: title, abs: abs, date: tx('published').slice(0, 10), source: 'arXiv:' + id,
+                 href: 'https://arxiv.org/abs/' + id, topic: topic(title, abs) });
+    });
+    return out;
+  }
+  function fetchArxiv() {
+    var ctl = ('AbortController' in window) ? new AbortController() : null;
+    var t = ctl ? setTimeout(function () { ctl.abort(); }, 12000) : null;
+    return fetch(ARXIV_URL, { signal: ctl ? ctl.signal : undefined })
+      .then(function (r) { if (!r.ok) throw new Error('arXiv ' + r.status); return r.text(); })
+      .then(function (x) { if (t) clearTimeout(t); return { list: parseArxiv(x), ok: true }; })
+      .catch(function () { if (t) clearTimeout(t); return { list: [], ok: false }; });
+  }
+  function fetchInspire() {
+    return fetch(PAPER_URL, { headers: { Accept: 'application/json' } })
+      .then(function (r) { if (!r.ok) throw new Error('INSPIRE ' + r.status); return r.json(); })
+      .then(function (d) { return { list: parsePapers(d), ok: true }; })
+      .catch(function () { return { list: [], ok: false }; });
+  }
+
   function run() {
     var snap = snapshotPapers();
-    fetch(PAPER_URL, { headers: { Accept: 'application/json' } })
-      .then(function (r) { if (!r.ok) throw new Error('INSPIRE ' + r.status); return r.json(); })
-      .then(function (data) { return { live: parsePapers(data), ok: true }; })
-      .catch(function () { return { live: [], ok: false }; })
-      .then(function (res) {
-        var papers = mergeLatest([res.live, snap.list]);
-        if (!papers.length) { fail('Could not reach INSPIRE just now.'); return; }
-        grid.innerHTML = papers.map(cardHTML).join('');
-        var when = new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' }) + ' IST';
-        if (stamp) {
-          stamp.textContent = res.ok
-            ? 'Checked ' + when + ' · INSPIRE HEP' + (snap.list.length ? ' + daily arXiv snapshot' : '')
-            : 'INSPIRE unreachable — showing the daily arXiv snapshot' + (snap.updated ? ' (' + snap.updated.slice(0, 10) + ')' : '');
-        }
-        if (badge) badge.innerHTML = '<span class="live-dot"></span>' + (res.ok ? 'Live' : 'Daily');
-      });
+    Promise.all([fetchArxiv(), fetchInspire()]).then(function (res) {
+      var ax = res[0], ins = res[1];
+      var papers = mergeLatest([ax.list, ins.list, snap.list]);
+      if (!papers.length) { fail('Could not reach arXiv or INSPIRE just now.'); return; }
+      grid.innerHTML = papers.map(cardHTML).join('');
+      var src = [ax.ok ? 'arXiv' : '', ins.ok ? 'INSPIRE HEP' : ''].filter(Boolean);
+      var when = new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' }) + ' IST';
+      if (stamp) {
+        stamp.textContent = src.length
+          ? 'Checked ' + when + ' · newest submissions from ' + src.join(' + ')
+          : 'arXiv and INSPIRE unreachable — showing the daily snapshot' + (snap.updated ? ' (' + snap.updated.slice(0, 10) + ')' : '');
+      }
+      if (badge) badge.innerHTML = '<span class="live-dot"></span>' + (src.length ? 'Live' : 'Daily');
+    });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
 
