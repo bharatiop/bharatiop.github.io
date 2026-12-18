@@ -1,8 +1,10 @@
 /* Live Field Intelligence — arXiv API (newest first) + INSPIRE HEP + daily snapshot. No invented papers. */
 (function () {
-  var PAPER_Q = '("neutron star" OR "neutron stars") AND ("equation of state" OR "tidal deformability" OR "dark matter" OR "f-mode" OR "gravitational waves" OR hyperon OR quarkyonic)';
+  var PAPER_Q = 't "neutron star" or t "neutron stars" or t "compact star" or t pulsar or t magnetar or t kilonova or t "dense matter" or t "equation of state" or (t "dark matter" and t star) or (t "gravitational wave" and t neutron)';
+  /* Title must be about neutron stars, dense matter, dark matter in stars, or NS gravitational waves. */
+  var TITLE_REL = /neutron[- ]stars?|proto-?neutron|compact[- ]stars?|pulsar|magnetar|kilonova|dense (nuclear |baryonic |quark )?matter|equation[- ]of[- ]state|hyperon|quark (matter|star)|tidal (deformab|love)|admixed|dark[- ]matter.*(star|stellar)|(star|stellar).*dark[- ]matter|gravitational[- ]wave.*(neutron|dense|equation|tidal|kilonova|merger)|(neutron|kilonova|merger).*gravitational[- ]wave/i;
   var CONF_Q = 'gravitational waves OR neutron stars';
-  var PAPER_URL = 'https://inspirehep.net/api/literature?sort=mostrecent&size=16&q=' + encodeURIComponent(PAPER_Q);
+  var PAPER_URL = 'https://inspirehep.net/api/literature?sort=mostrecent&size=40&q=' + encodeURIComponent(PAPER_Q);
   var CONF_URL = 'https://inspirehep.net/api/conferences?sort=datedesc&size=40&q=' + encodeURIComponent(CONF_Q);
   var MUST_NS = /neutron\s*stars?|compact\s*stars?|pulsar/i;
   var ARXIV_URL = 'https://export.arxiv.org/api/query?search_query=' +
@@ -49,7 +51,7 @@
 
   function topic(title, abs) {
     var t = (title + ' ' + abs).toLowerCase();
-    if (/dark matter|wimp|admixed/.test(t)) return 'Dark Matter';
+    if (/dark matter|wimp|admixed|axion/.test(t)) return 'Dark Matter';
     if (/f-mode|p-mode|oscillat|asteroseism/.test(t)) return 'Oscillations';
     if (/gravitational wave|ligo|lvk|tidal/.test(t)) return 'Gravitational Waves';
     if (/equation of state|eos|hyperon|quark/.test(t)) return 'EoS';
@@ -64,7 +66,7 @@
       var m = h.metadata || {};
       var title = ((m.titles || [])[0] || {}).title || '';
       var abs = absPlain(m);
-      if (!title || !MUST_NS.test(title + ' ' + abs)) return;
+      if (!title || !TITLE_REL.test(title)) return;
       var link = paperLink(m);
       if (!link) return;
       if (seen[title]) return;
@@ -78,7 +80,7 @@
         topic: topic(title, abs)
       });
     });
-    return out.slice(0, 6);
+    return out;
   }
 
   function parseConfs(data) {
@@ -155,6 +157,7 @@
   function mergeLatest(lists) {
     var seen = {}, out = [];
     lists.forEach(function (l) { (l || []).forEach(function (p) {
+      if (!p || !TITLE_REL.test(p.title || '')) return;
       var k = (p.href || p.title).replace(/v\d+$/, ''); if (seen[k]) return; seen[k] = 1; out.push(p);
     }); });
     out.sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; });
@@ -168,7 +171,7 @@
       function tx(tag) { var n = e.getElementsByTagName(tag)[0]; return n ? n.textContent.replace(/\s+/g, ' ').trim() : ''; }
       var title = tx('title'), abs = tx('summary');
       var id = tx('id').split('/abs/').pop().replace(/v\d+$/, '');
-      if (!title || !id || !MUST_NS.test(title + ' ' + abs)) return;
+      if (!title || !id || !TITLE_REL.test(title)) return;
       out.push({ title: title, abs: abs, date: tx('published').slice(0, 10), source: 'arXiv:' + id,
                  href: 'https://arxiv.org/abs/' + id, topic: topic(title, abs) });
     });

@@ -22,6 +22,10 @@ RELEVANT = re.compile(
     r"neutron|compact (star|object)|pulsar|dense (nuclear |baryonic )?matter|equation of state|hyperon|"
     r"quark|quarkyonic|tidal deformab|f-mode|quasinormal|magnetar|kilonova|binary neutron|nuclear matter|"
     r"symmetry energy|admixed|gravitational[ -]wave", re.I)
+TITLE_REL = re.compile(r"neutron[- ]stars?|proto-?neutron|compact[- ]stars?|pulsar|magnetar|kilonova|dense (nuclear |baryonic |quark )?matter|"
+    r"equation[- ]of[- ]state|hyperon|quark (matter|star)|tidal (deformab|love)|admixed|dark[- ]matter.*(star|stellar)|"
+    r"(star|stellar).*dark[- ]matter|gravitational[- ]wave.*(neutron|dense|equation|tidal|kilonova|merger)|"
+    r"(neutron|kilonova|merger).*gravitational[- ]wave", re.I)
 STRICT = re.compile(r"neutron|compact (star|object)|pulsar|dense (nuclear |baryonic )?matter|equation of state|"
                     r"hyperon|quarkyonic|tidal deformab|magnetar|kilonova|nuclear matter|symmetry energy|admixed", re.I)
 
@@ -54,14 +58,14 @@ def arxiv_papers(limit=18):
                      ["neutron star", "neutron stars", "dense matter", "equation of state", "compact star",
                       "pulsar", "hyperon", "tidal deformability", "nuclear matter"])
     url = ("http://export.arxiv.org/api/query?search_query=(" + cats + ")+AND+(" + kw + ")"
-           "&sortBy=submittedDate&sortOrder=descending&max_results=60")
+           "&sortBy=submittedDate&sortOrder=descending&max_results=100")
     ns = {"a": "http://www.w3.org/2005/Atom"}
     root = ET.fromstring(get(url))
     out, seen = [], set()
     for e in root.findall("a:entry", ns):
         title = re.sub(r"\s+", " ", e.findtext("a:title", "", ns)).strip()
         abs_ = re.sub(r"\s+", " ", e.findtext("a:summary", "", ns)).strip()
-        if not STRICT.search(title + " " + abs_): continue
+        if not TITLE_REL.search(title): continue
         idv = e.findtext("a:id", "", ns).rsplit("/abs/", 1)[-1]
         idv = re.sub(r"v\d+$", "", idv)
         if idv in seen: continue
@@ -81,7 +85,7 @@ def crossref(issns, days=150):
                "&filter=" + flt + "&sort=published&order=desc&select=DOI,title,author,container-title,short-container-title,issued,published,volume,page,article-number,URL")
         for it in json.loads(get(url)).get("message", {}).get("items", []):
             title = re.sub(r"<[^>]+>|\s+", " ", (it.get("title") or [""])[0]).strip()
-            if not title or not RELEVANT.search(title) or it.get("DOI") in seen: continue
+            if not title or not TITLE_REL.search(title) or it.get("DOI") in seen: continue
             seen.add(it.get("DOI"))
             dp = ((it.get("published") or it.get("issued") or {}).get("date-parts") or [[]])[0]
             if not dp or not dp[0]: continue
