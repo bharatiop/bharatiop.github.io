@@ -35,6 +35,46 @@ permalink: /publications/
     </div>
   </header>
 
+  <section class="pr-p-wrap pr-st" id="stats" aria-label="Publication statistics">
+    <div class="pr-p-head"><h2>Research stats</h2></div>
+    {% assign yrs = all_bk | group_by: "year" | sort: "name" %}
+    {% assign yrs_max = yrs | sort: "size" | last %}
+    {% assign allau = all_bk | map: "authors" | join: "|" | split: "|" | uniq %}
+    {% assign first_year = yrs | first %}
+    {% assign last_year = yrs | last %}
+    {% assign span = last_year.name | minus: first_year.name | plus: 1 %}
+    <div class="pr-st-cards">
+      <div><b>{{ pubd.size }}</b><span>Published</span></div>
+      <div><b>{{ pres.size }}</b><span>Preprints</span></div>
+      <div><b>{{ leads.size }}</b><span>Lead / corresponding</span></div>
+      <div><b>20</b><span>h-index</span></div>
+      <div><b>{{ span }}</b><span>Years active</span></div>
+      <div><b>{{ allau.size | minus: 1 }}</b><span>Co-authors</span></div>
+    </div>
+    <div class="pr-st-grid">
+      <div class="pr-st-panel">
+        <h3>Publications / year <small>{{ all_bk.size }} total</small></h3>
+        <div class="pr-st-bars" role="img" aria-label="Number of papers per year">
+          {% for y in yrs %}
+          <div class="pr-st-col"><i>{{ y.size }}</i><span style="height: {{ y.size | times: 100 | divided_by: yrs_max.size }}%"></span><em>{{ y.name }}</em></div>
+          {% endfor %}
+        </div>
+      </div>
+      <div class="pr-st-panel">
+        <h3>Papers by topic <small>a paper can have several</small></h3>
+        <div class="pr-st-hbars">
+          {% assign tdefs = "eos|Equation of state,osc|NS oscillations,dm|Dark matter,exo|Exotic matter,mg|Modified gravity,gw|GW &amp; multi-messenger,nuc|Nuclear structure" | split: "," %}
+          {% for d in tdefs %}
+          {% assign kv = d | split: "|" %}
+          {% assign tsel = all_bk | where_exp: "p", "p.tags contains kv[0]" %}
+          <a class="pr-st-row" href="#papers" data-topic="{{ kv[0] }}"><span>{{ kv[1] }}</span><span class="pr-st-track"><span style="width: {{ tsel.size | times: 100 | divided_by: all_bk.size }}%"></span></span><b>{{ tsel.size }}</b></a>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+    <p class="pr-st-note">Counts come from this site's publication list. Citation metrics: <a href="https://inspirehep.net/literature?q=a%20Kumar%2C%20Bharat%20and%20aff%20NIT%20Rourkela" target="_blank" rel="noopener">INSPIRE-HEP</a> · <a href="https://scholar.google.com/citations?user=4498IKgAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>.</p>
+  </section>
+
   <section class="pr-p-wrap" id="papers">
     <div class="pr-p-head">
       <h2>Papers</h2>
@@ -123,6 +163,9 @@ permalink: /publications/
   });
   var hm = /^#t=([a-z]+)$/.exec(location.hash || '');
   if (hm && chips.querySelector('button[data-f="' + hm[1] + '"]')) state.f = hm[1];
+  document.querySelectorAll('.pr-st-row[data-topic]').forEach(function (a) {
+    a.addEventListener('click', function () { state.f = a.dataset.topic; apply(); });
+  });
   document.getElementById('ppSearch').addEventListener('input', function () { state.q = this.value.trim().toLowerCase(); apply(); });
   apply();
 })();
