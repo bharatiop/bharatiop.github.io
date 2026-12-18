@@ -199,14 +199,12 @@
       var papers = mergeLatest([ax.list, ins.list, snap.list]);
       if (!papers.length) { fail('Could not reach arXiv or INSPIRE just now.'); return; }
       grid.innerHTML = papers.map(cardHTML).join('');
-      var src = [ax.ok ? 'arXiv' : '', ins.ok ? 'INSPIRE HEP' : ''].filter(Boolean);
+      var src = [ax.ok ? 'arXiv' : '', snap.list.length ? 'daily arXiv list' + (snap.updated ? ' (' + snap.updated.slice(0, 10) + ')' : '') : '', ins.ok ? 'INSPIRE HEP' : ''].filter(Boolean);
       var when = new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' }) + ' IST';
       if (stamp) {
-        stamp.textContent = src.length
-          ? 'Checked ' + when + ' · newest submissions from ' + src.join(' + ')
-          : 'arXiv and INSPIRE unreachable — showing the daily snapshot' + (snap.updated ? ' (' + snap.updated.slice(0, 10) + ')' : '');
+        stamp.textContent = 'Checked ' + when + ' · ' + (src.length ? 'from ' + src.join(' + ') : 'sources unreachable');
       }
-      if (badge) badge.innerHTML = '<span class="live-dot"></span>' + (src.length ? 'Live' : 'Daily');
+      if (badge) badge.innerHTML = '<span class="live-dot"></span>' + ((ax.ok || ins.ok) ? 'Live' : 'Daily');
     });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
