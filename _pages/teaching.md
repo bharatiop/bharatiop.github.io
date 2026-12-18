@@ -15,13 +15,13 @@ permalink: /teaching/
     <h1>Teaching</h1>
     <p>
       Courses taught by Dr. Bharat Kumar at the Department of Physics &amp; Astronomy, NIT Rourkela,
-      from first-year wave physics to graduate nuclear astrophysics, plus invited lectures and student supervision.
+      from mathematical physics and quantum mechanics to nuclear physics and quantum field theory, plus invited lectures and student supervision.
     </p>
     <div class="ev-hero-stats" aria-label="Teaching at a glance">
-      <div><b>5</b><span>Courses</span></div>
-      <div><b>UG · PG</b><span>Levels</span></div>
+      <div><b>10</b><span>Courses</span></div>
+      <div><b>7 · 3</b><span>Theory · Lab</span></div>
       <div><b>{{ lec_pdfs.size }}</b><span>Lecture PDFs</span></div>
-      <div><b>6</b><span>Invited talks</span></div>
+      <div><b>7</b><span>Invited talks</span></div>
     </div>
     <nav class="tch-jump" aria-label="On this page">
       <a href="#courses">Courses</a>
@@ -36,33 +36,29 @@ permalink: /teaching/
 
   <!-- COURSES -->
   <div class="section-header" id="courses">
-    <span class="eyebrow">Current &amp; Recent Courses</span>
+    <span class="eyebrow">Courses taught</span>
     <h2 class="section-title">Courses at NIT Rourkela</h2>
   </div>
+
+  <p class="section-lead" style="margin-bottom:20px;">
+    As listed on the <a href="https://www.nitrkl.ac.in/PH/~kumarbh/" target="_blank" rel="noopener">NIT Rourkela faculty profile ↗</a>.
+  </p>
 
   <div class="lf-toolbar tch-toolbar">
     <div class="lf-filters" role="group" aria-label="Filter courses" id="tchFilters">
       <button type="button" data-f="all" aria-pressed="true">All</button>
-      <button type="button" data-f="pg" aria-pressed="false">Postgraduate</button>
-      <button type="button" data-f="ug" aria-pressed="false">Undergraduate</button>
-      <button type="button" data-f="odd" aria-pressed="false">Odd semester</button>
-      <button type="button" data-f="even" aria-pressed="false">Even semester</button>
+      <button type="button" data-f="th" aria-pressed="false">Theory</button>
+      <button type="button" data-f="pr" aria-pressed="false">Practical</button>
     </div>
   </div>
 
   <div class="tch-grid" id="tchGrid">
 
-    <article class="tch-card tch-card-feature" data-tags="pg even">
+    <article class="tch-card tch-card-feature" data-tags="th">
       <div class="tch-card-top">
-        <span class="course-code">PH 5202</span>
-        <span class="tch-chip">M.Sc. Physics</span>
-        <span class="tch-chip tch-chip-sem">Even semester</span>
+        <span class="tch-chip">Theory</span>
       </div>
       <h3>Nuclear &amp; Particle Physics</h3>
-      <p>Postgraduate core course. Covers nuclear structure, nuclear forces, radioactive decay, nuclear reactions, fission and fusion, and introductory nuclear astrophysics (nucleosynthesis, neutron stars).</p>
-      <ul class="tch-topics" aria-label="Topics">
-        <li>Nuclear forces</li><li>Decay</li><li>Reactions</li><li>Fission &amp; fusion</li><li>Nucleosynthesis</li><li>Neutron stars</li>
-      </ul>
       <div class="tch-links">
         <a class="btn btn-primary" href="{{ site.url }}{{ site.baseurl }}/teaching/nuclear-physics/">Course homepage →</a>
         <a href="{{ site.url }}{{ site.baseurl }}/teaching/nuclear-physics/#lectures">Lectures</a>
@@ -70,56 +66,67 @@ permalink: /teaching/
       </div>
     </article>
 
-    <article class="tch-card" data-tags="pg ug odd">
+    <article class="tch-card" data-tags="th">
       <div class="tch-card-top">
-        <span class="course-code">PH 3101</span>
-        <span class="tch-chip">B.Tech. / M.Sc.</span>
-        <span class="tch-chip tch-chip-sem">Odd semester</span>
+        <span class="tch-chip">Theory</span>
       </div>
-      <h3>Quantum Mechanics</h3>
-      <p>Core course. The Schrödinger equation, operators and observables, hydrogen atom, angular momentum, perturbation theory, and an introduction to scattering theory.</p>
-      <ul class="tch-topics" aria-label="Topics">
-        <li>Operators</li><li>Hydrogen atom</li><li>Angular momentum</li><li>Perturbation theory</li><li>Scattering</li>
-      </ul>
+      <h3>Quantum Field Theory</h3>
     </article>
 
-    <article class="tch-card" data-tags="ug even">
+    <article class="tch-card" data-tags="th">
       <div class="tch-card-top">
-        <span class="course-code">PH 2102</span>
-        <span class="tch-chip">B.Tech. (all branches)</span>
-        <span class="tch-chip tch-chip-sem">Even semester</span>
+        <span class="tch-chip">Theory</span>
       </div>
-      <h3>Waves and Optics</h3>
-      <p>Engineering physics course on wave mechanics, interference, diffraction, polarisation and optical instruments, for B.Tech. students across all disciplines.</p>
-      <ul class="tch-topics" aria-label="Topics">
-        <li>Interference</li><li>Diffraction</li><li>Polarisation</li><li>Optical instruments</li>
-      </ul>
+      <h3>Quantum Mechanics - II</h3>
     </article>
 
-    <article class="tch-card" data-tags="pg odd">
+    <article class="tch-card" data-tags="th">
       <div class="tch-card-top">
-        <span class="course-code">PH 5301</span>
-        <span class="tch-chip">M.Sc. elective</span>
-        <span class="tch-chip tch-chip-sem">Odd semester</span>
-      </div>
-      <h3>Astrophysics</h3>
-      <p>Stellar structure and evolution, compact objects (white dwarfs, neutron stars, black holes), cosmology fundamentals, and multi-messenger astronomy including gravitational waves.</p>
-      <ul class="tch-topics" aria-label="Topics">
-        <li>Stellar evolution</li><li>Compact objects</li><li>Cosmology</li><li>Gravitational waves</li>
-      </ul>
-    </article>
-
-    <article class="tch-card" data-tags="ug pg even">
-      <div class="tch-card-top">
-        <span class="course-code">PH 4014</span>
-        <span class="tch-chip">B.Tech. minor / M.Sc.</span>
-        <span class="tch-chip tch-chip-sem">Even semester</span>
+        <span class="tch-chip">Theory</span>
       </div>
       <h3>Atomic &amp; Molecular Physics</h3>
-      <p>Atomic structure, fine and hyperfine structure, multi-electron atoms, molecular bonding, spectroscopy and lasers. Builds on quantum mechanics and electromagnetism.</p>
-      <ul class="tch-topics" aria-label="Topics">
-        <li>Fine structure</li><li>Multi-electron atoms</li><li>Spectroscopy</li><li>Lasers</li>
-      </ul>
+    </article>
+
+    <article class="tch-card" data-tags="th">
+      <div class="tch-card-top">
+        <span class="tch-chip">Theory</span>
+      </div>
+      <h3>Basic Mathematical Physics</h3>
+    </article>
+
+    <article class="tch-card" data-tags="th">
+      <div class="tch-card-top">
+        <span class="tch-chip">Theory</span>
+      </div>
+      <h3>Electrostatics &amp; Magnetostatics</h3>
+    </article>
+
+    <article class="tch-card" data-tags="th">
+      <div class="tch-card-top">
+        <span class="tch-chip">Theory</span>
+      </div>
+      <h3>Physics - II</h3>
+    </article>
+
+    <article class="tch-card" data-tags="pr">
+      <div class="tch-card-top">
+        <span class="tch-chip">Practical</span>
+      </div>
+      <h3>Computational Physics Laboratory</h3>
+    </article>
+
+    <article class="tch-card" data-tags="pr">
+      <div class="tch-card-top">
+        <span class="tch-chip">Practical</span>
+      </div>
+      <h3>Computer Programming Laboratory</h3>
+    </article>
+
+    <article class="tch-card" data-tags="pr">
+      <div class="tch-card-top">
+        <span class="tch-chip">Practical</span>
+      </div>
+      <h3>Physics Laboratory</h3>
     </article>
 
   </div>
@@ -158,6 +165,13 @@ permalink: /teaching/
   </div>
 
   <ol class="tch-talks">
+    <li>
+      <span class="tch-year">2026</span>
+      <div><span class="tch-kind">Invited talk</span>
+        <p><em>Discussion Meeting “Theory of Tidal Deformation: From Nuclear Theory to Gravitational Wave Observations”, ICTS-TIFR, Bengaluru.</em><br>
+        Talk: <em>“The Structure of PSR J0737-3039A: Imprints of Tidal Deformability and Nuclear Theory.”</em>
+        <a href="https://www.youtube.com/watch?v=2O5M4CN6-NU" target="_blank" rel="noopener">Watch on YouTube ↗</a></p></div>
+    </li>
     <li>
       <span class="tch-year">2020</span>
       <div><span class="tch-kind">Invited talk</span>

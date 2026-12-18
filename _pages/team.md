@@ -44,7 +44,7 @@ permalink: /team/
         <a href="{{ site.url }}{{ site.baseurl }}/downloads/CV.pdf">CV</a>
         <a href="https://scholar.google.com/citations?user=4498IKgAAAAJ&hl=en" target="_blank" rel="noopener">Scholar</a>
         <a href="https://arxiv.org/search/?searchtype=author&query=Kumar+Bharat" target="_blank" rel="noopener">arXiv</a>
-        <a href="https://website.nitrkl.ac.in/PH/FacultyDetails/kumarbh" target="_blank" rel="noopener">Faculty page</a>
+        <a href="https://www.nitrkl.ac.in/PH/~kumarbh/" target="_blank" rel="noopener">Faculty page</a>
         <a href="mailto:kumarbh@nitrkl.ac.in">Email</a>
       </div>
     </div>
