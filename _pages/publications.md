@@ -101,9 +101,9 @@ permalink: /publications/
     <div class="pr-p-list" id="ppList">
       {% assign prev_year = "" %}{% assign yr_n = 0 %}
       {% for p in site.data.papers %}
-      {% if p.year == prev_year %}{% assign yr_n = yr_n | plus: 1 %}{% else %}{% assign yr_n = 1 %}{% assign prev_year = p.year %}{% endif %}
-      <article class="pr-p-item" data-a="{{ p.tags | join: ' ' }}">
-        <span class="pr-p-year">{{ p.year }}<small>({{ yr_n }})</small></span>
+      {% if p.year == prev_year %}{% assign yr_n = yr_n | plus: 1 %}{% else %}{% assign yr_n = 1 %}{% assign prev_year = p.year %}<h3 class="pr-p-yearhead" data-y="{{ p.year }}" id="y{{ p.year }}">{{ p.year }}</h3>{% endif %}
+      <article class="pr-p-item" data-y="{{ p.year }}" data-a="{{ p.tags | join: ' ' }}">
+        <span class="pr-p-year">({{ yr_n }})</span>
         <div class="pr-p-body">
           <h3>{{ p.title }}</h3>
           <div class="pr-p-meta">
@@ -152,6 +152,9 @@ permalink: /publications/
       var okF = state.f === 'all' || (' ' + it.dataset.a + ' ').indexOf(' ' + state.f + ' ') > -1;
       var ok = okF && (!state.q || it.dataset.text.indexOf(state.q) > -1);
       it.hidden = !ok; if (ok) shown++;
+    });
+    list.querySelectorAll('.pr-p-yearhead').forEach(function (h) {
+      h.hidden = !items.some(function (it) { return it.dataset.y === h.dataset.y && !it.hidden; });
     });
     document.getElementById('ppCount').textContent = shown + ' of ' + items.length;
     document.getElementById('ppEmpty').hidden = shown > 0;
