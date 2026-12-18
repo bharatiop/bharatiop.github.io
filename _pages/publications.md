@@ -63,7 +63,7 @@ permalink: /publications/
       {% for p in site.data.papers %}
       {% if p.year == prev_year %}{% assign yr_n = yr_n | plus: 1 %}{% else %}{% assign yr_n = 1 %}{% assign prev_year = p.year %}{% endif %}
       <article class="pr-p-item" data-a="{{ p.tags | join: ' ' }}">
-        <span class="pr-p-year">{{ p.year }} <small>({{ yr_n }})</small></span>
+        <span class="pr-p-year">{{ p.year }}<small>({{ yr_n }})</small></span>
         <div class="pr-p-body">
           <h3>{{ p.title }}</h3>
           <div class="pr-p-meta">
