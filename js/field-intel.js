@@ -140,20 +140,43 @@
     if (badge) badge.innerHTML = '<span class="live-dot"></span>Offline';
   }
 
-  fetch(PAPER_URL, { headers: { Accept: 'application/json' } })
-    .then(function (r) { if (!r.ok) throw new Error('INSPIRE ' + r.status); return r.json(); })
-    .then(function (data) {
-      var papers = parsePapers(data);
-      if (!papers.length) throw new Error('empty');
-      grid.innerHTML = papers.map(cardHTML).join('');
-      if (stamp) {
-        stamp.textContent = 'Updated ' + new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' }) + ' IST · source INSPIRE HEP';
-      }
-      if (badge) badge.innerHTML = '<span class="live-dot"></span>Live';
-    })
-    .catch(function () {
-      fail('Could not reach INSPIRE just now.');
-    });
+  /* Daily snapshot written by .github/workflows/update-feeds.yml (arXiv API). */
+  function snapshotPapers() {
+    try {
+      var el = document.getElementById('feed-seed');
+      var snap = (JSON.parse(el.textContent).snapshot || {}).papers || {};
+      return { list: snap.arxiv || [], updated: (JSON.parse(el.textContent).snapshot || {}).updated || '' };
+    } catch (e) { return { list: [], updated: '' }; }
+  }
+  function mergeLatest(lists) {
+    var seen = {}, out = [];
+    lists.forEach(function (l) { (l || []).forEach(function (p) {
+      var k = p.href || p.title; if (seen[k]) return; seen[k] = 1; out.push(p);
+    }); });
+    out.sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; });
+    return out.slice(0, 6);
+  }
+
+  function run() {
+    var snap = snapshotPapers();
+    fetch(PAPER_URL, { headers: { Accept: 'application/json' } })
+      .then(function (r) { if (!r.ok) throw new Error('INSPIRE ' + r.status); return r.json(); })
+      .then(function (data) { return { live: parsePapers(data), ok: true }; })
+      .catch(function () { return { live: [], ok: false }; })
+      .then(function (res) {
+        var papers = mergeLatest([res.live, snap.list]);
+        if (!papers.length) { fail('Could not reach INSPIRE just now.'); return; }
+        grid.innerHTML = papers.map(cardHTML).join('');
+        var when = new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' }) + ' IST';
+        if (stamp) {
+          stamp.textContent = res.ok
+            ? 'Checked ' + when + ' · INSPIRE HEP' + (snap.list.length ? ' + daily arXiv snapshot' : '')
+            : 'INSPIRE unreachable — showing the daily arXiv snapshot' + (snap.updated ? ' (' + snap.updated.slice(0, 10) + ')' : '');
+        }
+        if (badge) badge.innerHTML = '<span class="live-dot"></span>' + (res.ok ? 'Live' : 'Daily');
+      });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
 
   if (confList) {
     fetch(CONF_URL, { headers: { Accept: 'application/json' } })
