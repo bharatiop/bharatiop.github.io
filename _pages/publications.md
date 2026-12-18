@@ -60,17 +60,6 @@ permalink: /publications/
           {% endfor %}
         </div>
       </div>
-      <div class="pr-st-panel">
-        <h3>Papers by topic <small>a paper can have several</small></h3>
-        <div class="pr-st-hbars">
-          {% assign tdefs = "eos|Equation of state,osc|NS oscillations,dm|Dark matter,exo|Exotic matter,mg|Modified gravity,gw|GW &amp; multi-messenger,nuc|Nuclear structure" | split: "," %}
-          {% for d in tdefs %}
-          {% assign kv = d | split: "|" %}
-          {% assign tsel = all_bk | where_exp: "p", "p.tags contains kv[0]" %}
-          <a class="pr-st-row" href="#papers" data-topic="{{ kv[0] }}"><span>{{ kv[1] }}</span><span class="pr-st-track"><span style="width: {{ tsel.size | times: 100 | divided_by: all_bk.size }}%"></span></span><b>{{ tsel.size }}</b></a>
-          {% endfor %}
-        </div>
-      </div>
     </div>
     <p class="pr-st-note">Counts come from this site's publication list. Citation metrics: <a href="https://inspirehep.net/literature?q=a%20Kumar%2C%20Bharat%20and%20aff%20NIT%20Rourkela" target="_blank" rel="noopener">INSPIRE-HEP</a> · <a href="https://scholar.google.com/citations?user=4498IKgAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>.</p>
   </section>
