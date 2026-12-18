@@ -6,6 +6,9 @@ sitemap: true
 permalink: /publications/
 ---
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Literata:wght@600&display=swap">
 
 {% assign all_bk = site.data.papers | where: "bk", true %}
 {% assign pubd = all_bk | where: "preprint", false %}
@@ -56,9 +59,11 @@ permalink: /publications/
     </div>
 
     <div class="pr-p-list" id="ppList">
+      {% assign prev_year = "" %}{% assign yr_n = 0 %}
       {% for p in site.data.papers %}
+      {% if p.year == prev_year %}{% assign yr_n = yr_n | plus: 1 %}{% else %}{% assign yr_n = 1 %}{% assign prev_year = p.year %}{% endif %}
       <article class="pr-p-item" data-a="{{ p.tags | join: ' ' }}">
-        <span class="pr-p-year">{{ p.year }}</span>
+        <span class="pr-p-year">{{ p.year }} <small>({{ yr_n }})</small></span>
         <div class="pr-p-body">
           <h3>{{ p.title }}</h3>
           <div class="pr-p-meta">
