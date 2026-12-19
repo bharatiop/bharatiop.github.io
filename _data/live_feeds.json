@@ -1,10 +1,46 @@
 {
- "updated": "2026-12-18T11:41Z",
+ "updated": "2026-12-19T06:58Z",
  "note": "Regenerated daily by .github/workflows/update-feeds.yml (scripts/update_feeds.py).",
  "conferences": [],
  "positions": [],
  "papers": {
   "aps": [
+   {
+    "title": "Quasiequilibrium sequence analysis for black hole-neutron star gravitational wave events",
+    "authors": "Antonio Lanza, Samuel D. Tootle, Andrea Lapi",
+    "journal": "Phys. Rev. D",
+    "ref": "Phys. Rev. D",
+    "date": "2026-12-18",
+    "href": "https://doi.org/10.1103/lqkl-hj4s",
+    "doi": "10.1103/lqkl-hj4s"
+   },
+   {
+    "title": "Search for eccentric neutron star-black hole binaries in advanced LIGO’s fourth observing run using effective-one-body waveforms",
+    "authors": "Aleyna Akyüz, Keisi Kacanja, Rahul Dhurkunde et al.",
+    "journal": "Phys. Rev. D",
+    "ref": "Phys. Rev. D",
+    "date": "2026-12-18",
+    "href": "https://doi.org/10.1103/rxbw-pwbv",
+    "doi": "10.1103/rxbw-pwbv"
+   },
+   {
+    "title": "Late-time echoes from planar wave-packet scattering by an ultracompact star",
+    "authors": "Shanshan Deng, Jian-hua He",
+    "journal": "Phys. Rev. D",
+    "ref": "Phys. Rev. D",
+    "date": "2026-12-18",
+    "href": "https://doi.org/10.1103/9l44-w9y6",
+    "doi": "10.1103/9l44-w9y6"
+   },
+   {
+    "title": "Survival of dark matter spikes: Stellar and compact-object perturbations",
+    "authors": "Theophanes K. Karydas, Francesca Scarcella, Bradley J. Kavanagh et al.",
+    "journal": "Phys. Rev. D",
+    "ref": "Phys. Rev. D",
+    "date": "2026-12-18",
+    "href": "https://doi.org/10.1103/d8cx-kz1l",
+    "doi": "10.1103/d8cx-kz1l"
+   },
    {
     "title": "Nonradial oscillations of realistic anisotropic neutron stars: Polar modes",
     "authors": "L. M. Becerra, José F. Rodríguez-Ruiz, E. A. Becerra-Vergara et al.",
@@ -76,42 +112,6 @@
     "date": "2026-12-11",
     "href": "https://doi.org/10.1103/k44h-xctf",
     "doi": "10.1103/k44h-xctf"
-   },
-   {
-    "title": "Hyperonic equation of state for neutron stars: A systematic Bayesian comparison of density-dependent and nonlinear relativistic mean-field models",
-    "authors": "Pedro Sanson, Tuhin Malik, Constança Providência",
-    "journal": "Phys. Rev. D",
-    "ref": "Phys. Rev. D 114, 123031",
-    "date": "2026-12-10",
-    "href": "https://doi.org/10.1103/nmnp-7yxk",
-    "doi": "10.1103/nmnp-7yxk"
-   },
-   {
-    "title": "Two-fluid radial stability of dark-matter-admixed compact objects: Dark compact planets, dark white dwarfs, dark neutron stars, and dark oysters",
-    "authors": "José C. Jiménez, Oscar Pastor, Laura Tolos",
-    "journal": "Phys. Rev. D",
-    "ref": "Phys. Rev. D",
-    "date": "2026-12-09",
-    "href": "https://doi.org/10.1103/4hj6-yf92",
-    "doi": "10.1103/4hj6-yf92"
-   },
-   {
-    "title": "Rotating neutron star migrations as a standardized test for      3   +   1      numerical relativity",
-    "authors": "Óscar H. Petit, José A. Font, Nikolaos Stergioulas",
-    "journal": "Phys. Rev. D",
-    "ref": "Phys. Rev. D 114, 124042",
-    "date": "2026-12-08",
-    "href": "https://doi.org/10.1103/6y51-6vpz",
-    "doi": "10.1103/6y51-6vpz"
-   },
-   {
-    "title": "Low-    T   /   |   W   |    instabilities in differentially rotating neutron stars resembling merger remnants",
-    "authors": "Georgios Lioutas, Panagiotis Iosif, Andreas Bauswein et al.",
-    "journal": "Phys. Rev. D",
-    "ref": "Phys. Rev. D 114, 123021",
-    "date": "2026-12-08",
-    "href": "https://doi.org/10.1103/fr4l-4ngn",
-    "doi": "10.1103/fr4l-4ngn"
    }
   ],
   "aas": [
