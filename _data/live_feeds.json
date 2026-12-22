@@ -1,10 +1,28 @@
 {
- "updated": "2026-12-21T07:54Z",
+ "updated": "2026-12-22T07:58Z",
  "note": "Regenerated daily by .github/workflows/update-feeds.yml (scripts/update_feeds.py).",
  "conferences": [],
  "positions": [],
  "papers": {
   "aps": [
+   {
+    "title": "Binary neutron star mergers with sphincs_bssn: Temperature-dependent equations of state and damping of constraint violations",
+    "authors": "Bhaskar Biswas, Stephan Rosswog, Peter Diener et al.",
+    "journal": "Phys. Rev. D",
+    "ref": "Phys. Rev. D 114, 123044",
+    "date": "2026-12-21",
+    "href": "https://doi.org/10.1103/9h78-37b9",
+    "doi": "10.1103/9h78-37b9"
+   },
+   {
+    "title": "Light clusters in warm magnetized stellar matter: Equation of state and thermodynamic response",
+    "authors": "Luigi Scurto, Stefano Burrello, Maria Colonna",
+    "journal": "Phys. Rev. C",
+    "ref": "Phys. Rev. C",
+    "date": "2026-12-21",
+    "href": "https://doi.org/10.1103/57sz-ss2y",
+    "doi": "10.1103/57sz-ss2y"
+   },
    {
     "title": "Quasiequilibrium sequence analysis for black hole-neutron star gravitational wave events",
     "authors": "Antonio Lanza, Samuel D. Tootle, Andrea Lapi",
@@ -69,15 +87,6 @@
     "doi": "10.1103/pmd5-xz1b"
    },
    {
-    "title": "Robust finite-momentum instabilities in dense matter",
-    "authors": "André G. da Silva, Ricardo L. S. Farias, Theo Motta et al.",
-    "journal": "Phys. Rev. D",
-    "ref": "Phys. Rev. D",
-    "date": "2026-12-14",
-    "href": "https://doi.org/10.1103/hrbc-bhhq",
-    "doi": "10.1103/hrbc-bhhq"
-   },
-   {
     "title": "Nonradial oscillation modes of axion condensed neutron stars in the Cowling approximation",
     "authors": "Antonio Gómez-Bañón, Pantelis Pnigouras, José A. Pons",
     "journal": "Phys. Rev. D",
@@ -96,22 +105,13 @@
     "doi": "10.1103/p1fx-d4vd"
    },
    {
-    "title": "Projecting the ultimate pulsar timing sensitivity to dark matter substructure in a stochastic gravitational wave background",
-    "authors": "Joshua W. Foster, Tanner Trickle, Fabrizio Vassallo",
+    "title": "Hyperonic equation of state for neutron stars: A systematic Bayesian comparison of density-dependent and nonlinear relativistic mean-field models",
+    "authors": "Pedro Sanson, Tuhin Malik, Constança Providência",
     "journal": "Phys. Rev. D",
-    "ref": "Phys. Rev. D",
-    "date": "2026-12-11",
-    "href": "https://doi.org/10.1103/crct-fghh",
-    "doi": "10.1103/crct-fghh"
-   },
-   {
-    "title": "Erratum: Predictions on observing hot holographic quark stars with gravitational waves [Phys. Rev. D 112, 123020 (2025)]",
-    "authors": "Le-Feng Chen, Heng-Yi Yuan, Meng-Hua Zhou et al.",
-    "journal": "Phys. Rev. D",
-    "ref": "Phys. Rev. D",
-    "date": "2026-12-11",
-    "href": "https://doi.org/10.1103/k44h-xctf",
-    "doi": "10.1103/k44h-xctf"
+    "ref": "Phys. Rev. D 114, 123031",
+    "date": "2026-12-10",
+    "href": "https://doi.org/10.1103/nmnp-7yxk",
+    "doi": "10.1103/nmnp-7yxk"
    }
   ],
   "aas": [
@@ -123,6 +123,24 @@
     "date": "2026-12-21",
     "href": "https://doi.org/10.3847/1538-4357/aec919",
     "doi": "10.3847/1538-4357/aec919"
+   },
+   {
+    "title": "Galactic Outflows Regulate  r  -process Enrichment from Neutron Star Mergers",
+    "authors": "Takuji Tsujimoto, Junichi Baba",
+    "journal": "ApJ",
+    "ref": "ApJ 1014, 11",
+    "date": "2026-12-21",
+    "href": "https://doi.org/10.3847/1538-4357/aec943",
+    "doi": "10.3847/1538-4357/aec943"
+   },
+   {
+    "title": "Evidence for a Prograde-spinning Neutron Star in HMXB 4U 1538-522 Revealed by Fluorescent Iron Line Timing",
+    "authors": "Takuto 田拓仁 Narita 成, Yujirou Saitou, Teruaki 戸輝揚 Enoto 榎 et al.",
+    "journal": "ApJL",
+    "ref": "ApJL 1014, L8",
+    "date": "2026-12-21",
+    "href": "https://doi.org/10.3847/2041-8213/aebb23",
+    "doi": "10.3847/2041-8213/aebb23"
    },
    {
     "title": "The Kick Velocities of Neutron Stars in Binary Systems",
@@ -195,24 +213,6 @@
     "date": "2026-12-02",
     "href": "https://doi.org/10.3847/1538-4357/aebf5e",
     "doi": "10.3847/1538-4357/aebf5e"
-   },
-   {
-    "title": "General Relativistic Simulations of the Nonlinear Evolution of  r  -modes in Rapidly Rotating Neutron Stars",
-    "authors": "Justin K. Yu, A. Melatos",
-    "journal": "ApJ",
-    "ref": "ApJ 1012, 223",
-    "date": "2026-11-25",
-    "href": "https://doi.org/10.3847/1538-4357/aeb4b7",
-    "doi": "10.3847/1538-4357/aeb4b7"
-   },
-   {
-    "title": "Finite Temperature Effects on  g  -Modes of Warm Neutron Stars",
-    "authors": "David Morales-Zapien, Prashanth Jaikumar, Thomas Klähn",
-    "journal": "ApJ",
-    "ref": "ApJ 1012, 209",
-    "date": "2026-11-24",
-    "href": "https://doi.org/10.3847/1538-4357/aeb1d5",
-    "doi": "10.3847/1538-4357/aeb1d5"
    },
    {
     "title": "Reaching for the Edge. II. Stellar Halos out to Large Radii as a Tracer of Dark Matter Halo Mass",
@@ -327,6 +327,62 @@
   ],
   "arxiv": [
    {
+    "title": "Freeze-in Dark Matter as Late-Time Heat Engine for Neutron Stars",
+    "abs": "Present-day neutron stars (NS) can contain an abundant but extremely weakly-coupled population of $\\sim {\\cal O}(1-100)\\,{\\rm MeV}$ dark matter (DM) particles $χ$ produced in the same core-collapse supernova event that gave birth to a NS. Building on our previous work, we analyze the case of freeze-in dark matter connected to the Standard Model via a massive dark photon. The effective coupling con",
+    "date": "2026-12-21",
+    "source": "arXiv:2612.34064",
+    "href": "https://arxiv.org/abs/2612.34064",
+    "topic": "Dark Matter"
+   },
+   {
+    "title": "QCD bounds on the pressure in neutron star mergers",
+    "abs": "Neutron star merger simulations rely on models at temperatures ($T$) and baryon densities where QCD cannot be solved directly. Using thermodynamic stability and causality, we show that lattice and perturbative QCD set lower bounds on the pressure in this regime. At $T=100$ MeV, the pressure of all nine hadronic models we test is too low to be consistent with lattice QCD, and most models also viola",
+    "date": "2026-12-20",
+    "source": "arXiv:2612.33592",
+    "href": "https://arxiv.org/abs/2612.33592",
+    "topic": "Gravitational Waves"
+   },
+   {
+    "title": "Hyperon pair spin correlations in proton-proton and proton-lead collisions at LHC energies",
+    "abs": "The $ΛΛ$, $Λ\\barΛ$, and $\\barΛ\\barΛ$ hyperon pair spin correlations (HPSCs) are measured in proton-proton (pp) collisions at $\\sqrt{s}$ = 13 TeV and proton-lead (pPb) collisions at a center-of-mass energy per nucleon pair $\\sqrt{s_\\mathrm{NN}}$ = 8.16 TeV. The HPSCs are extracted from angular correlations between the hyperon decay protons and antiprotons, whose directions in the respective hyperon",
+    "date": "2026-12-20",
+    "source": "arXiv:2612.33371",
+    "href": "https://arxiv.org/abs/2612.33371",
+    "topic": "EoS"
+   },
+   {
+    "title": "Octupole forcing, free eccentricity, and relativistic periastron advance in hierarchical pulsar triples",
+    "abs": "In a nearly circular pulsar binary, a distant companion can drive the eccentricity vector even at zero inner eccentricity. This Newtonian forcing complicates the identification of secular modes and the measurement of relativistic periastron advance. We derive the leading octupole forcing for unequal inner masses and compare singly and doubly averaged models with direct integrations of the Einstein",
+    "date": "2026-12-20",
+    "source": "arXiv:2612.32721",
+    "href": "https://arxiv.org/abs/2612.32721",
+    "topic": "Neutron Stars"
+   },
+   {
+    "title": "Spatial Offsets between X-ray and TeV Emission from a Single Pulsar-Injected Electron Population in Magnetic-Mirage Halos",
+    "abs": "Spatially offset or multipeaked gamma-ray emission can complicate the association of an extended source with a nearby pulsar. Building on the magnetic-mirage framework for anisotropic transport and projection, we test whether a single pulsar-injected electron population can produce displaced X-ray synchrotron and TeV inverse-Compton morphologies. We follow electron trajectories through three-dimen",
+    "date": "2026-12-19",
+    "source": "arXiv:2612.32133",
+    "href": "https://arxiv.org/abs/2612.32133",
+    "topic": "Neutron Stars"
+   },
+   {
+    "title": "Probing magnetar central engines in short GRBs through fallback accretion and extended X-ray emission",
+    "abs": "Short gamma-ray bursts (sGRBs) are associated with compact binary mergers, as confirmed by the joint detection of GW 170817 and GRB 170817A. However, the nature of the post-merger remnant remains uncertain, with possible outcomes ranging from prompt black-hole formation to a long-lived millisecond magnetar. Magnetar central engines can be constrained indirectly via extended X-ray emission or late-",
+    "date": "2026-12-19",
+    "source": "arXiv:2612.31965",
+    "href": "https://arxiv.org/abs/2612.31965",
+    "topic": "Gravitational Waves"
+   },
+   {
+    "title": "The Galactic Fossil Record of Neutron Star Mergers: Mapping $r$-process Enrichment from Stars to Planetary Systems",
+    "abs": "The present-day distribution of $r$-process elements in the Milky Way records not only their nucleosynthetic origin, but also their transport, mixing, and redistribution during Galactic assembly. We use the cosmological Milky Way simulation {\\tt Eris}, enriched with neutron star merger ejecta, to trace this fossil record through the stellar and gaseous components of the Galaxy and into planet-form",
+    "date": "2026-12-18",
+    "source": "arXiv:2612.31760",
+    "href": "https://arxiv.org/abs/2612.31760",
+    "topic": "Gravitational Waves"
+   },
+   {
     "title": "Searching for Ultralight Dark Matter with Pulsar Timing Correlations as a Smoking Gun",
     "abs": "We present the first dedicated search for pulsar auto- and cross-correlations induced by ultralight axion-like dark matter (ALDM) in timing, using the third data release of the Parkes Pulsar Timing Array (PTA) program. Pulsar correlations capture the spatial and temporal coherence of the macroscopic ALDM wave field, offering a powerful diagnostic to separate genuine signals from noise. We validate",
     "date": "2026-12-18",
@@ -413,62 +469,6 @@
     "source": "arXiv:2612.27383",
     "href": "https://arxiv.org/abs/2612.27383",
     "topic": "Neutron Stars"
-   },
-   {
-    "title": "Accelerating Inference of the Neutron Star Equation of State with Normalizing Flows",
-    "abs": "The neutron star equation of state (EoS) can be probed through observations of binary neutron star coalescences in gravitational waves (GWs), as well as through electromagnetic (EM) observations of pulsars. The tool GWXtreme was developed to perform Bayesian model selection and hierarchical inference from independent GW observations, and has since been expanded to perform multi-messenger inference",
-    "date": "2026-12-16",
-    "source": "arXiv:2612.27124",
-    "href": "https://arxiv.org/abs/2612.27124",
-    "topic": "Gravitational Waves"
-   },
-   {
-    "title": "HD 165353: The Nearest Known Neutron-Star Candidate Orbiting a Sun-like Star, 250 Light-Years Away",
-    "abs": "Gaia DR4 shows that the Sun-like G dwarf HD 165353, 77 pc (250 light-years) away, has an unseen companion of M2 = 1.40 [1.36, 1.44] Msun (68%) on a 9.8-yr orbit. This mass matches the DR4 catalogue value and straddles the maximum white-dwarf (WD) mass of 1.37-1.38 Msun, with P(M2 > 1.382) = 0.67. The radial-velocity and astrometric orbits agree to 2%. A line-free companion therefore emits < 2.1% o",
-    "date": "2026-12-16",
-    "source": "arXiv:2612.27051",
-    "href": "https://arxiv.org/abs/2612.27051",
-    "topic": "Neutron Stars"
-   },
-   {
-    "title": "Long, high-accuracy SpEC waveforms for black hole-neutron star binaries across mass ratio and tidal deformability",
-    "abs": "Black hole-neutron star (BHNS) mergers probe strong-field gravity, dense nuclear matter, and the transition between purely gravitational-wave sources and multimessenger systems. Accurate waveform models remain limited by sparse numerical-relativity coverage of the BHNS parameter space with simulations sufficiently long and accurate to capture tidal effects and disruption through late inspiral and ",
-    "date": "2026-12-16",
-    "source": "arXiv:2612.26964",
-    "href": "https://arxiv.org/abs/2612.26964",
-    "topic": "Gravitational Waves"
-   },
-   {
-    "title": "Dynamical Friction of Binary Pulsars in Globular Clusters",
-    "abs": "We study dynamical friction (DF) exerted by the stellar background on binary pulsars in globular clusters (GCs) and estimate its contribution to the orbital-period derivative, $\\dot{P}_b$. Within an initially circular-orbit approximation, DF induces phase-dependent orbital perturbations, from which we extract the secular evolution through orbital averaging. Comparing the characteristic magnitudes ",
-    "date": "2026-12-16",
-    "source": "arXiv:2612.26792",
-    "href": "https://arxiv.org/abs/2612.26792",
-    "topic": "Neutron Stars"
-   },
-   {
-    "title": "Phase selection and the trace anomaly in color-superconducting quark stars within an RG-consistent NJL model",
-    "abs": "The effect of competition between color-superconducting phases on the trace anomaly of quark matter in compact stars is examined. Three-flavor matter in bare quark stars is described by a renormalization-group-consistent Nambu--Jona-Lasinio model, with the stellar surface defined by vanishing pressure at finite density. Relative weights are assigned to points on a grid of vector and diquark coupli",
-    "date": "2026-12-16",
-    "source": "arXiv:2612.26189",
-    "href": "https://arxiv.org/abs/2612.26189",
-    "topic": "Gravitational Waves"
-   },
-   {
-    "title": "Symmetry Energy Effects on Dense Matter and Neutron Stars",
-    "abs": "We investigate the effects of the nuclear symmetry-energy slope parameter $L$ on neutron-star properties using the NL3L family of relativistic mean-field (RMF) models. We examine the mass-radius relations, hadron-quark pasta structures, and thermal profiles of isentropic protoneutron stars. The results show that the mass and radial extent of the hadron-quark mixed phase increase with $L$ over the ",
-    "date": "2026-12-16",
-    "source": "arXiv:2612.26016",
-    "href": "https://arxiv.org/abs/2612.26016",
-    "topic": "EoS"
-   },
-   {
-    "title": "A Massive Neutron Star Candidate in an Eccentric Binary Revealed by Gaia DR4",
-    "abs": "Mass measurements of massive neutron stars constrain the dense-matter equation of state and inform their formation and evolution. Using Gaia DR4 non-single-star orbital solutions, we identify a massive neutron star candidate in the compact, eccentric binary Gaia DR4 870745967190617344 (G8707). Joint analysis of Gaia epoch astrometry, radial velocities, LAMOST spectroscopy, and broadband photometry",
-    "date": "2026-12-16",
-    "source": "arXiv:2612.25937",
-    "href": "https://arxiv.org/abs/2612.25937",
-    "topic": "EoS"
    }
   ]
  }
