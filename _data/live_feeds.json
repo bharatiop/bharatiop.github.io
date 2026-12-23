@@ -1,10 +1,37 @@
 {
- "updated": "2026-12-22T07:58Z",
+ "updated": "2026-12-23T07:52Z",
  "note": "Regenerated daily by .github/workflows/update-feeds.yml (scripts/update_feeds.py).",
  "conferences": [],
  "positions": [],
  "papers": {
   "aps": [
+   {
+    "title": "Equation of State for the Edge Flow of Chiral Colloidal Fluids",
+    "authors": "Jessica Metzger, Cory Hargus, Julien Tailleur et al.",
+    "journal": "Phys. Rev. Lett.",
+    "ref": "Phys. Rev. Lett. 137, 268301",
+    "date": "2026-12-22",
+    "href": "https://doi.org/10.1103/t1pn-7fkr",
+    "doi": "10.1103/t1pn-7fkr"
+   },
+   {
+    "title": "Equation of state classification of core-collapse supernovae with a network of gravitational-wave detectors",
+    "authors": "A. Akhmetali, Y. S. Abylkairov, J. A. Font et al.",
+    "journal": "Phys. Rev. D",
+    "ref": "Phys. Rev. D 114, 123048",
+    "date": "2026-12-22",
+    "href": "https://doi.org/10.1103/j5v2-dp1m",
+    "doi": "10.1103/j5v2-dp1m"
+   },
+   {
+    "title": "Magnetic-field dependence of the QCD electric screening mass parameter through      g   4      in hot and dense matter",
+    "authors": "Najmul Haque",
+    "journal": "Phys. Rev. D",
+    "ref": "Phys. Rev. D",
+    "date": "2026-12-22",
+    "href": "https://doi.org/10.1103/159m-w38t",
+    "doi": "10.1103/159m-w38t"
+   },
    {
     "title": "Binary neutron star mergers with sphincs_bssn: Temperature-dependent equations of state and damping of constraint violations",
     "authors": "Bhaskar Biswas, Stephan Rosswog, Peter Diener et al.",
@@ -69,15 +96,6 @@
     "doi": "10.1103/d8rw-v65s"
    },
    {
-    "title": "Hadron polarization and equation of state at energies available at the Facility for Antiproton and Ion Research FAIR and for the RHIC Beam Energy Scan experiments",
-    "authors": "Dai-Neng Liu, Jan Steinheimer, Kai-Jia Sun et al.",
-    "journal": "Phys. Rev. C",
-    "ref": "Phys. Rev. C",
-    "date": "2026-12-17",
-    "href": "https://doi.org/10.1103/144k-vbwr",
-    "doi": "10.1103/144k-vbwr"
-   },
-   {
     "title": "Impact of neutrino-electron scattering and an improved treatment of pair processes on binary neutron star mergers",
     "authors": "Francois Foucart, Samantha Rath, Rowan Davidson et al.",
     "journal": "Phys. Rev. D",
@@ -94,24 +112,6 @@
     "date": "2026-12-11",
     "href": "https://doi.org/10.1103/dt68-r6lb",
     "doi": "10.1103/dt68-r6lb"
-   },
-   {
-    "title": "Neutron stars in a conservative      f   (   R   ,   T   )      gravity",
-    "authors": "Ronaldo V. Lobato, Geanderson A. Carvalho, Carlos E. C. Montaña et al.",
-    "journal": "Phys. Rev. D",
-    "ref": "Phys. Rev. D",
-    "date": "2026-12-11",
-    "href": "https://doi.org/10.1103/p1fx-d4vd",
-    "doi": "10.1103/p1fx-d4vd"
-   },
-   {
-    "title": "Hyperonic equation of state for neutron stars: A systematic Bayesian comparison of density-dependent and nonlinear relativistic mean-field models",
-    "authors": "Pedro Sanson, Tuhin Malik, Constança Providência",
-    "journal": "Phys. Rev. D",
-    "ref": "Phys. Rev. D 114, 123031",
-    "date": "2026-12-10",
-    "href": "https://doi.org/10.1103/nmnp-7yxk",
-    "doi": "10.1103/nmnp-7yxk"
    }
   ],
   "aas": [
@@ -225,6 +225,15 @@
    }
   ],
   "other": [
+   {
+    "title": "Galaxy Star Formation in a Dark Matter Rich COSMOS Region: A Controlled Subaru Comparison with Two Disconnected Reference Regions",
+    "authors": "A Ediz, H A Dal",
+    "journal": "Monthly Notices of the Royal Astronomical Society",
+    "ref": "Monthly Notices of the Royal Astronomical Society, stag2449",
+    "date": "2026-12-22",
+    "href": "https://doi.org/10.1093/mnras/stag2449",
+    "doi": "10.1093/mnras/stag2449"
+   },
    {
     "title": "The MeerKAT Pulsar Timing Array: Search for gravitational wave bursts with memory with the 4.5-yr data release",
     "authors": "Pratyasha Gitika, Ryan M Shannon, Daniel J Reardon et al.",
