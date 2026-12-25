@@ -1,10 +1,28 @@
 {
- "updated": "2026-12-24T07:54Z",
+ "updated": "2026-12-25T08:07Z",
  "note": "Regenerated daily by .github/workflows/update-feeds.yml (scripts/update_feeds.py).",
  "conferences": [],
  "positions": [],
  "papers": {
   "aps": [
+   {
+    "title": "Inferring neutron-star properties from postmerger gravitational-wave spectra with neural networks",
+    "authors": "Dimitrios Pesios, Nikolaos Stergioulas",
+    "journal": "Phys. Rev. D",
+    "ref": "Phys. Rev. D",
+    "date": "2026-12-24",
+    "href": "https://doi.org/10.1103/7tkj-bcjn",
+    "doi": "10.1103/7tkj-bcjn"
+   },
+   {
+    "title": "Gravitational waves from primordial black holes: Connecting low-frequency scalar-induced signatures to high-frequency binary mergers",
+    "authors": "Ashu Kushwaha",
+    "journal": "Phys. Rev. D",
+    "ref": "Phys. Rev. D 114, L121305",
+    "date": "2026-12-24",
+    "href": "https://doi.org/10.1103/5xfp-63bg",
+    "doi": "10.1103/5xfp-63bg"
+   },
    {
     "title": "New framework for lightning-fast gravitational wave analysis of pulsar timing data",
     "authors": "Aiden Gundersen, Rutger van Haasteren, Neil J. Cornish et al.",
@@ -94,24 +112,6 @@
     "date": "2026-12-18",
     "href": "https://doi.org/10.1103/d8cx-kz1l",
     "doi": "10.1103/d8cx-kz1l"
-   },
-   {
-    "title": "Nonradial oscillations of realistic anisotropic neutron stars: Polar modes",
-    "authors": "L. M. Becerra, José F. Rodríguez-Ruiz, E. A. Becerra-Vergara et al.",
-    "journal": "Phys. Rev. D",
-    "ref": "Phys. Rev. D 114, 124060",
-    "date": "2026-12-17",
-    "href": "https://doi.org/10.1103/d8rw-v65s",
-    "doi": "10.1103/d8rw-v65s"
-   },
-   {
-    "title": "Impact of neutrino-electron scattering and an improved treatment of pair processes on binary neutron star mergers",
-    "authors": "Francois Foucart, Samantha Rath, Rowan Davidson et al.",
-    "journal": "Phys. Rev. D",
-    "ref": "Phys. Rev. D",
-    "date": "2026-12-15",
-    "href": "https://doi.org/10.1103/pmd5-xz1b",
-    "doi": "10.1103/pmd5-xz1b"
    }
   ],
   "aas": [
@@ -197,15 +197,6 @@
     "doi": "10.3847/1538-4357/aebf9e"
    },
    {
-    "title": "Two-dimensional Pulsar Distance Inference from Nanohertz Gravitational Waves",
-    "authors": "Si-Ren Xiao, Ji-Yu Song, Yue Shao et al.",
-    "journal": "ApJL",
-    "ref": "ApJL 1013, L11",
-    "date": "2026-12-08",
-    "href": "https://doi.org/10.3847/2041-8213/aec439",
-    "doi": "10.3847/2041-8213/aec439"
-   },
-   {
     "title": "Neutron Star Mass–Radius Constraints for EXO 0748-676 from 2008 to 2025 Quiescent X-Ray Spectra",
     "authors": "Mingyang Wang, Guobao Zhang, Ang Li",
     "journal": "ApJ",
@@ -222,6 +213,15 @@
     "date": "2026-12-02",
     "href": "https://doi.org/10.3847/1538-4357/aebf5e",
     "doi": "10.3847/1538-4357/aebf5e"
+   },
+   {
+    "title": "Reaching for the Edge. II. Stellar Halos out to Large Radii as a Tracer of Dark Matter Halo Mass",
+    "authors": "Katya Leidig, Benedikt Diemer, Song 崧 Huang 黄 et al.",
+    "journal": "ApJ",
+    "ref": "ApJ 1012, 185",
+    "date": "2026-11-20",
+    "href": "https://doi.org/10.3847/1538-4357/aeb4a2",
+    "doi": "10.3847/1538-4357/aeb4a2"
    }
   ],
   "other": [
@@ -335,6 +335,22 @@
    }
   ],
   "arxiv": [
+   {
+    "title": "Evidence for a Prograde-spinning Neutron Star in HMXB 4U1538-522 Revealed by Fluorescent Iron Line Timing",
+    "abs": "Strong pulsar kicks during supernova explosions in binary systems are thought to produce a fraction of retrograde-spinning neutron stars (NSs) in high-mass X-ray binaries (HMXBs) with wider orbital separations. However, it is usually difficult to measure the spin direction of an NS, prograde or retrograde, relative to the orbital motion. Here, we report clear evidence for a \"prograde\" spinning NS ",
+    "date": "2026-12-24",
+    "source": "arXiv:2612.40348",
+    "href": "https://arxiv.org/abs/2612.40348",
+    "topic": "Neutron Stars"
+   },
+   {
+    "title": "Exploring the transverse scale of scattering screens through scintillation of pulsars in globular clusters",
+    "abs": "Secondary spectrum analysis of pulsar scintillation is a powerful tool for probing the line-of-sight (LoS) positions and effective velocities of scattering screens in the interstellar medium (ISM). Single LoS observations cannot adequately measure the transverse physical scales of scintillation screens, a constraint essential for revealing the physical nature of the screens. Exploiting the dense L",
+    "date": "2026-12-24",
+    "source": "arXiv:2612.40166",
+    "href": "https://arxiv.org/abs/2612.40166",
+    "topic": "Neutron Stars"
+   },
    {
     "title": "Bayesian phase-coherent timing of the Be/X-ray pulsar 2S 1553-542: a 16-yr orbital ephemeris and a spin-up rate scaling as $L^{1.3}$",
     "abs": "Be/X-ray binary pulsars are natural laboratories for measuring parameters related to binary orbits and accretion torques, but within one outburst the orbital Doppler shifts and the intrinsic spin-up are hard to separate. For 2S 1553-542, previous orbital solutions rely on single outbursts and diverge when extrapolated across epochs. In this paper, we have studied its timing across four Type~II out",
@@ -462,22 +478,6 @@
     "source": "arXiv:2612.37356",
     "href": "https://arxiv.org/abs/2612.37356",
     "topic": "Neutron Stars"
-   },
-   {
-    "title": "How isotropic is the nanohertz sky? Anisotropies and their detectability with pulsar timing arrays",
-    "abs": "Pulsar timing arrays (PTAs) have found evidence of a gravitational-wave background through the Hellings--Downs (HD) correlation of the timing residuals. We describe the PTA correlations of an anisotropic background through the multipoles $\\mathcal{A}_{LM}$ of the angular distribution of the gravitons, including the pulsar term and the finite number of pulsars. Averaged over the pairs at fixed sepa",
-    "date": "2026-12-22",
-    "source": "arXiv:2612.36940",
-    "href": "https://arxiv.org/abs/2612.36940",
-    "topic": "Gravitational Waves"
-   },
-   {
-    "title": "Influence of perturbative QCD correction for strong interaction and colour superconductivity on the structural properties of quark stars",
-    "abs": "The emergence of deconfined quark matter and colour superconducting phases in the ultra-dense cores of compact stars represents a fundamental prediction of quantum chromodynamics (QCD) at extreme baryon densities. We investigate the impact of perturbative QCD corrections and colour superconductivity on the equation of state of dense quark matter within a unified interacting quark matter framework.",
-    "date": "2026-12-22",
-    "source": "arXiv:2612.39284",
-    "href": "https://arxiv.org/abs/2612.39284",
-    "topic": "Gravitational Waves"
    }
   ]
  }
