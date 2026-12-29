@@ -1,10 +1,46 @@
 {
- "updated": "2026-12-28T08:53Z",
+ "updated": "2026-12-29T08:52Z",
  "note": "Regenerated daily by .github/workflows/update-feeds.yml (scripts/update_feeds.py).",
  "conferences": [],
  "positions": [],
  "papers": {
   "aps": [
+   {
+    "title": "Observable signatures of a quarkyonic phase in neutron stars",
+    "authors": "Probit J Kalita, Tuhin Malik, Tianqi Zhao et al.",
+    "journal": "Phys. Rev. D",
+    "ref": "Phys. Rev. D 114, 123052",
+    "date": "2026-12-28",
+    "href": "https://doi.org/10.1103/1r5b-x7mv",
+    "doi": "10.1103/1r5b-x7mv"
+   },
+   {
+    "title": "Superfluid fraction and effective ion mass in the crystalline crust of a neutron star: Role of interband response",
+    "authors": "N. Chamel",
+    "journal": "Phys. Rev. C",
+    "ref": "Phys. Rev. C 114, 065807",
+    "date": "2026-12-28",
+    "href": "https://doi.org/10.1103/46d8-5j85",
+    "doi": "10.1103/46d8-5j85"
+   },
+   {
+    "title": "Robust finite-momentum instabilities in dense matter",
+    "authors": "André G. da Silva, Ricardo L. S. Farias, Theo Motta et al.",
+    "journal": "Phys. Rev. D",
+    "ref": "Phys. Rev. D 114, L111901",
+    "date": "2026-12-28",
+    "href": "https://doi.org/10.1103/hrbc-bhhq",
+    "doi": "10.1103/hrbc-bhhq"
+   },
+   {
+    "title": "Erratum: Predictions on observing hot holographic quark stars with gravitational waves [Phys. Rev. D  112  , 123020 (2025)]",
+    "authors": "Le-Feng Chen, Heng-Yi Yuan, Meng-Hua Zhou et al.",
+    "journal": "Phys. Rev. D",
+    "ref": "Phys. Rev. D 114, 129904",
+    "date": "2026-12-28",
+    "href": "https://doi.org/10.1103/k44h-xctf",
+    "doi": "10.1103/k44h-xctf"
+   },
    {
     "title": "Inferring neutron-star properties from postmerger gravitational-wave spectra with neural networks",
     "authors": "Dimitrios Pesios, Nikolaos Stergioulas",
@@ -76,42 +112,6 @@
     "date": "2026-12-21",
     "href": "https://doi.org/10.1103/57sz-ss2y",
     "doi": "10.1103/57sz-ss2y"
-   },
-   {
-    "title": "Quasiequilibrium sequence analysis for black hole-neutron star gravitational wave events",
-    "authors": "Antonio Lanza, Samuel D. Tootle, Andrea Lapi",
-    "journal": "Phys. Rev. D",
-    "ref": "Phys. Rev. D",
-    "date": "2026-12-18",
-    "href": "https://doi.org/10.1103/lqkl-hj4s",
-    "doi": "10.1103/lqkl-hj4s"
-   },
-   {
-    "title": "Search for eccentric neutron star-black hole binaries in advanced LIGO’s fourth observing run using effective-one-body waveforms",
-    "authors": "Aleyna Akyüz, Keisi Kacanja, Rahul Dhurkunde et al.",
-    "journal": "Phys. Rev. D",
-    "ref": "Phys. Rev. D",
-    "date": "2026-12-18",
-    "href": "https://doi.org/10.1103/rxbw-pwbv",
-    "doi": "10.1103/rxbw-pwbv"
-   },
-   {
-    "title": "Late-time echoes from planar wave-packet scattering by an ultracompact star",
-    "authors": "Shanshan Deng, Jian-hua He",
-    "journal": "Phys. Rev. D",
-    "ref": "Phys. Rev. D",
-    "date": "2026-12-18",
-    "href": "https://doi.org/10.1103/9l44-w9y6",
-    "doi": "10.1103/9l44-w9y6"
-   },
-   {
-    "title": "Survival of dark matter spikes: Stellar and compact-object perturbations",
-    "authors": "Theophanes K. Karydas, Francesca Scarcella, Bradley J. Kavanagh et al.",
-    "journal": "Phys. Rev. D",
-    "ref": "Phys. Rev. D",
-    "date": "2026-12-18",
-    "href": "https://doi.org/10.1103/d8cx-kz1l",
-    "doi": "10.1103/d8cx-kz1l"
    }
   ],
   "aas": [
@@ -226,6 +226,15 @@
   ],
   "other": [
    {
+    "title": "Probing cosmic topology with the stochastic gravitational-wave background: Discrete spectra, cubic selection rules, and pulsar-timing-array projection",
+    "authors": "Li-e Qiang, Peng Xu",
+    "journal": "Physics of the Dark Universe",
+    "ref": "Physics of the Dark Universe 55, 102559",
+    "date": "2027-02-01",
+    "href": "https://doi.org/10.1016/j.dark.2026.102559",
+    "doi": "10.1016/j.dark.2026.102559"
+   },
+   {
     "title": "Galaxy Star Formation in a Dark Matter Rich COSMOS Region: A Controlled Subaru Comparison with Two Disconnected Reference Regions",
     "authors": "A Ediz, H A Dal",
     "journal": "Monthly Notices of the Royal Astronomical Society",
@@ -316,15 +325,6 @@
     "doi": "10.1016/j.dark.2026.102533"
    },
    {
-    "title": "Probing Cosmic Topology with the Stochastic Gravitational-Wave Background: Discrete Spectra, Cubic Selection Rules, and Pulsar-Timing-Array Projection",
-    "authors": "Li-e Qiang, Peng Xu",
-    "journal": "Physics of the Dark Universe",
-    "ref": "Physics of the Dark Universe, 102559",
-    "date": "2026-12-01",
-    "href": "https://doi.org/10.1016/j.dark.2026.102559",
-    "doi": "10.1016/j.dark.2026.102559"
-   },
-   {
     "title": "The imprint of individual neutron star spins on ejecta,  r  -process nucleosynthesis, and kilonovae in binary neutron star mergers",
     "authors": "Beyhan Karakaş, Rahime Matur, David Radice et al.",
     "journal": "Monthly Notices of the Royal Astronomical Society",
@@ -335,6 +335,62 @@
    }
   ],
   "arxiv": [
+   {
+    "title": "The pulsar PSR J0614+2229 was born with a tiny natal kick",
+    "abs": "Most isolated neutron stars are born with large kicks of hundreds of km/s, but neutron stars in globular clusters and binaries demonstrate that some must receive weaker kicks. These have generally been difficult to measure since the velocities of the neutron star progenitors are usually unknown. Using Gaia Data Release 4 and archival Very Long Baseline Array astrometry, we show that the young (~90",
+    "date": "2026-12-28",
+    "source": "arXiv:2612.45066",
+    "href": "https://arxiv.org/abs/2612.45066",
+    "topic": "Gravitational Waves"
+   },
+   {
+    "title": "Probing Cosmic Topology with the Stochastic Gravitational-Wave Background: Discrete Spectra,Cubic Selection Rules, and Pulsar-Timing-Array Projection",
+    "abs": "Compact spatial topology restricts tensor eigenmodes in a Friedmann-Lemaître-Robertson-Walker universe and can leave signatures in the stochastic gravitational-wave background (SGWB). We develop a compact-space tensor-mode treatment for the cubic 3-torus $T^3$, with the 3-sphere $S^3$ as a maximally symmetric comparison. Recovering the flat continuum limit for the polarization-summed dimensionless",
+    "date": "2026-12-28",
+    "source": "arXiv:2612.44578",
+    "href": "https://arxiv.org/abs/2612.44578",
+    "topic": "Gravitational Waves"
+   },
+   {
+    "title": "Dynamical response of kaon-condensed matter to neutron-star oscillations",
+    "abs": "Dynamical response of kaon-condensed phase to neutron-star oscillations is investigated. The adiabatic sound velocity with frozen weak reactions, generated by oscillations of neutron stars, is obtained in the low-temperature case. Combined with the standard sound velocity, which has kink structures at the onset of additional particles such as hyperons and kaon condensation, it is shown that a sign",
+    "date": "2026-12-28",
+    "source": "arXiv:2612.44437",
+    "href": "https://arxiv.org/abs/2612.44437",
+    "topic": "Oscillations"
+   },
+   {
+    "title": "Emergence and Extraction of the Maximum Mass of Spherical Neutron Stars",
+    "abs": "Individual neutron star (NS) masses can be measured astronomically, whereas the maximum mass of spherical NSs, known as the Tolman--Oppenheimer--Volkoff (TOV) mass $M_{\\rm{TOV}}$, is in essence a theoretical limit. Can this limit be inferred from stars that have not yet reached it? Across diverse equations of state (EOSs), we uncover a nearly linear decrease in the mass log-stability slope with NS",
+    "date": "2026-12-27",
+    "source": "arXiv:2612.43158",
+    "href": "https://arxiv.org/abs/2612.43158",
+    "topic": "Neutron Stars"
+   },
+   {
+    "title": "Backward evolution: a method to infer natal kicks from isolated pulsars, double neutron stars and X-ray binaries",
+    "abs": "Inferring natal kicks from the outcomes of binary stars that form one (or more) neutron stars requires knowing both the properties of the remnant system (single or binary); the branching ratio for forming that outcome; and the probability such an outcome could be observed. Working backwards from the final state and performing direct numerical quadrature for natal kicks lets us incorporate many dif",
+    "date": "2026-12-26",
+    "source": "arXiv:2612.42903",
+    "href": "https://arxiv.org/abs/2612.42903",
+    "topic": "Neutron Stars"
+   },
+   {
+    "title": "Critical Scaling Laws for Neutron-Star Twins and Binary Tides",
+    "abs": "As neutron-star twins emerge, their coexistence mass interval narrows faster than their tidal contrast fades. Near a regular cubic onset, we derive a mass width proportional to $D^3$ and an integrated binary tidal contrast proportional to $D^4$ at fixed chirp mass, where $D$ is the midpoint radius separation. Radius and tidal contrasts share a limiting distribution. A fraction $\\sin(3\\arccos f)$ o",
+    "date": "2026-12-26",
+    "source": "arXiv:2612.42454",
+    "href": "https://arxiv.org/abs/2612.42454",
+    "topic": "Gravitational Waves"
+   },
+   {
+    "title": "X-ray Spectral Evolution of Neutron Star Low-mass X-ray Binaries: XSPECT/XPoSat view",
+    "abs": "We present the results of a detailed spectral evolution study of six neutron star low-mass X-ray binaries: Cyg X-2, 4U 1820-30,4U 0614+091, Ser X-1, GX 9+1, and 4U 1735-44, in the soft energy band using data from X-ray SPECtroscopy and Timing (\\textit{XSPECT}) payload onboard \\textit{XPoSat}. The observations revealed a prominent HB and NB in the HID of Cyg X-2. The source 4U 0614+091 showed `isla",
+    "date": "2026-12-25",
+    "source": "arXiv:2612.42276",
+    "href": "https://arxiv.org/abs/2612.42276",
+    "topic": "Neutron Stars"
+   },
    {
     "title": "Evidence for a Prograde-spinning Neutron Star in HMXB 4U1538-522 Revealed by Fluorescent Iron Line Timing",
     "abs": "Strong pulsar kicks during supernova explosions in binary systems are thought to produce a fraction of retrograde-spinning neutron stars (NSs) in high-mass X-ray binaries (HMXBs) with wider orbital separations. However, it is usually difficult to measure the spin direction of an NS, prograde or retrograde, relative to the orbital motion. Here, we report clear evidence for a \"prograde\" spinning NS ",
@@ -422,62 +478,6 @@
     "source": "arXiv:2612.38945",
     "href": "https://arxiv.org/abs/2612.38945",
     "topic": "Dark Matter"
-   },
-   {
-    "title": "Radial stability and nonlinear dynamics of two-fluid neutron stars across multiple turning points",
-    "abs": "Neutron stars that contain dark matter (DM) coupled to the hadronic matter (HM) only through gravity are two-fluid stars with two separately conserved particle numbers. We study their radial stability with linear perturbation theory and general-relativistic two-fluid hydrodynamics. Along sequences of fixed DM particle number, the lowest radial mode changes sign at the mass maximum to within $5\\tim",
-    "date": "2026-12-23",
-    "source": "arXiv:2612.38932",
-    "href": "https://arxiv.org/abs/2612.38932",
-    "topic": "Dark Matter"
-   },
-   {
-    "title": "Binary neutron star formation channels: connecting stellar evolution to gravitational-wave observations",
-    "abs": "Radio pulsar surveys and gravitational-wave observations have revealed a growing population of binary neutron stars (BNSs), whose stellar progenitors remain uncertain because of the challenges of binary evolution modelling. We investigate how BNS formation channels depend on uncertain binary-evolution parameters and how they shape observable properties, in particular the cosmological merger rate. ",
-    "date": "2026-12-23",
-    "source": "arXiv:2612.38913",
-    "href": "https://arxiv.org/abs/2612.38913",
-    "topic": "Gravitational Waves"
-   },
-   {
-    "title": "QCD equation of state for hydrodynamic evolution across critical surfaces",
-    "abs": "We implement critical surfaces and first-order phase transitions in a four-dimensional model of the QCD equation of state with baryon, strangeness, and electric charge. The critical region of the three-dimensional Ising model is projected onto the crossover-type model of the equation of state NEOS-4D. The obtained equation of state is then applied to hydrodynamic simulations of the QCD matter crea",
-    "date": "2026-12-23",
-    "source": "arXiv:2612.38236",
-    "href": "https://arxiv.org/abs/2612.38236",
-    "topic": "EoS"
-   },
-   {
-    "title": "Quark Matter Phase Boundary Propagation in Neutron Star Mergers",
-    "abs": "We study the propagation of a phase boundary between metastable nuclear matter and quark matter under the conditions found in neutron stars, neutron star mergers, and supernovae. Existing studies of the observable signatures of a first-order deconfinement transition in post-merger dynamics generally assume this conversion is instantaneous, while studies focusing on interface modes during inspiral ",
-    "date": "2026-12-22",
-    "source": "arXiv:2612.37996",
-    "href": "https://arxiv.org/abs/2612.37996",
-    "topic": "Oscillations"
-   },
-   {
-    "title": "Two-meson exchange hyperon-nucleon potential with explicit SU(3) symmetry breaking II: Planar and crossed box diagrams",
-    "abs": "We complete the derivation of the strangeness $S=-1$ hyperon-nucleon two-meson exchange potential with intermediate decuplet baryon excitations in the framework of chiral effective field theory. As in our first paper on this topic, we account for flavor SU(3) symmetry breaking effects, stemming not only from different meson masses, but also from different SU(3) octet and decuplet baryon masses. We",
-    "date": "2026-12-22",
-    "source": "arXiv:2612.37984",
-    "href": "https://arxiv.org/abs/2612.37984",
-    "topic": "EoS"
-   },
-   {
-    "title": "Detectable gravity modes in coalescing subsolar neutron stars",
-    "abs": "Although nuclear theory permits relativistic stars to hold masses of $\\approx 0.1 M_\\odot$, there have been no confident measurements of subsolar neutron stars. Since gravitational waves are a natural messenger for compact objects, the LIGO-Virgo-KAGRA Collaboration successively performs targeted searches for subsolar binary mergers, so far only yielding tantalizing sub-threshold candidates. We id",
-    "date": "2026-12-22",
-    "source": "arXiv:2612.37626",
-    "href": "https://arxiv.org/abs/2612.37626",
-    "topic": "Gravitational Waves"
-   },
-   {
-    "title": "Millisecond pulsars in M13: timing analysis, propagation effects and properties of the cluster",
-    "abs": "We present a detailed study of eight millisecond pulsars (MSPs) in the globular cluster M13, based on 6.7 years of observations with the Five-hundred-meter Aperture Spherical Telescope (FAST). Using polarization profiles, we measure their rotation measures (RMs) and derive their line-of-sight (LoS) magnetic field strengths toward the cluster. Differential RM and DM measurements suggest a weak inte",
-    "date": "2026-12-22",
-    "source": "arXiv:2612.37356",
-    "href": "https://arxiv.org/abs/2612.37356",
-    "topic": "Neutron Stars"
    }
   ]
  }
