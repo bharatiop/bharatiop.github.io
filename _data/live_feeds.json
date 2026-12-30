@@ -1,10 +1,19 @@
 {
- "updated": "2026-12-29T08:52Z",
+ "updated": "2026-12-30T08:41Z",
  "note": "Regenerated daily by .github/workflows/update-feeds.yml (scripts/update_feeds.py).",
  "conferences": [],
  "positions": [],
  "papers": {
   "aps": [
+   {
+    "title": "Optical Spectroscopy of          Cf           253   ,   254          Near the    N   =   152    Neutron Shell: Implications for Kilonova Spectra",
+    "authors": "Sebastian Berndt, Joseph S. Andrews, Andrey I. Bondarev et al.",
+    "journal": "Phys. Rev. Lett.",
+    "ref": "Phys. Rev. Lett. 137, 272701",
+    "date": "2026-12-29",
+    "href": "https://doi.org/10.1103/nntw-51l1",
+    "doi": "10.1103/nntw-51l1"
+   },
    {
     "title": "Observable signatures of a quarkyonic phase in neutron stars",
     "authors": "Probit J Kalita, Tuhin Malik, Tianqi Zhao et al.",
@@ -103,15 +112,6 @@
     "date": "2026-12-21",
     "href": "https://doi.org/10.1103/9h78-37b9",
     "doi": "10.1103/9h78-37b9"
-   },
-   {
-    "title": "Light clusters in warm magnetized stellar matter: Equation of state and thermodynamic response",
-    "authors": "Luigi Scurto, Stefano Burrello, Maria Colonna",
-    "journal": "Phys. Rev. C",
-    "ref": "Phys. Rev. C",
-    "date": "2026-12-21",
-    "href": "https://doi.org/10.1103/57sz-ss2y",
-    "doi": "10.1103/57sz-ss2y"
    }
   ],
   "aas": [
@@ -253,10 +253,10 @@
     "doi": "10.1093/mnras/stag2410"
    },
    {
-    "title": "Formation and Detectability of PSR J0653+0443-like Extremely Eccentric Binary Neutron Stars in the Milky Way",
+    "title": "Formation and detectability of PSR J0653+0443-like extremely eccentric binary neutron stars in the Milky Way",
     "authors": "Zhiwei Chen, Jihui Zhang, Youjun Lu",
     "journal": "Monthly Notices of the Royal Astronomical Society",
-    "ref": "Monthly Notices of the Royal Astronomical Society, stag2371",
+    "ref": "Monthly Notices of the Royal Astronomical Society 554, stag2371",
     "date": "2026-12-12",
     "href": "https://doi.org/10.1093/mnras/stag2371",
     "doi": "10.1093/mnras/stag2371"
@@ -335,6 +335,54 @@
    }
   ],
   "arxiv": [
+   {
+    "title": "Finite-distance overlap reduction functions for astrometry and pulsar timing in an isotropic gravitational-wave background",
+    "abs": "We derive the first unified real-space closed forms for astrometric and timing--astrometric overlap reduction functions at arbitrary angles and finite distances, retaining all star and pulsar terms. For an isotropic, parity-even background of luminal waves, the 24 timing, astrometric, and mixed kernels reduce by symmetry to 21 expressions with five elementary and five exponential-integral terms. L",
+    "date": "2026-12-29",
+    "source": "arXiv:2612.47074",
+    "href": "https://arxiv.org/abs/2612.47074",
+    "topic": "Gravitational Waves"
+   },
+   {
+    "title": "Spotlights in the sky: a transdimensional Gaussian-Beam framework for mapping the Gravitational Wave Background with Pulsar Timing Arrays",
+    "abs": "Characterizing anisotropy in the gravitational Wave background (GWB) is crucial for understanding its physical origin. Current pulsar timing array (PTA) anisotropy searches typically employ fixed basis decompositions with a priori truncation, imposing an angular resolution that is not adapted to the information content of the PTA data. We present a data-driven approach to GWB map making using a tr",
+    "date": "2026-12-29",
+    "source": "arXiv:2612.46778",
+    "href": "https://arxiv.org/abs/2612.46778",
+    "topic": "Gravitational Waves"
+   },
+   {
+    "title": "Probing hidden angular momentum reservoirs in neutron stars through glitch histories",
+    "abs": "Pulsar glitches are sudden increases in a neutron star's rotation rate. These events are thought to draw angular momentum from an internal superfluid reservoir\\cite{anderson1975pulsar,alpar1984vortexa}. The long-term glitch activity constrains the mean rate of angular momentum transfer\\cite{link1999pulsar}, whereas the largest observed glitch sets a lower bound on the reservoir's storage capacity\\",
+    "date": "2026-12-29",
+    "source": "arXiv:2612.46630",
+    "href": "https://arxiv.org/abs/2612.46630",
+    "topic": "Neutron Stars"
+   },
+   {
+    "title": "Optimal Statistic for Searching for Alternative Polarizations in Pulsar Timing Arrays: Distribution and Significance",
+    "abs": "Pulsar timing arrays are capable of detecting nanohertz stochastic gravitational-wave backgrounds (SGWBs) and offer a direct test of gravitational-wave polarizations beyond general relativity. The spatial correlation patterns corresponding to these polarizations serve as the primary signature for identifying them within PTA data. However, even disregarding the influence of noise, the measured corr",
+    "date": "2026-12-29",
+    "source": "arXiv:2612.46595",
+    "href": "https://arxiv.org/abs/2612.46595",
+    "topic": "Gravitational Waves"
+   },
+   {
+    "title": "Macroscopic handedness of neutron stars: From magnetic helicity to signed spin-kick correlations via neutrino transport",
+    "abs": "Can the spin and kick of a newborn neutron star reflect the handedness of its internal magnetic field? We show that parity-violating neutrino transport provides a mechanism for converting magnetic handedness into a signed spin-kick correlation. We uncover a geometric connection between magnetic helicity and neutrino-induced spin-kick helicity, defined as the scalar product of the resulting momentu",
+    "date": "2026-12-29",
+    "source": "arXiv:2612.45992",
+    "href": "https://arxiv.org/abs/2612.45992",
+    "topic": "Neutron Stars"
+   },
+   {
+    "title": "Damping and growth times of the $f$-mode of rapidly rotating neutron stars in full general relativity",
+    "abs": "In a neutron star that spins fast enough, gravitational waves make the fundamental ($f$) mode grow instead of damping it. How fast it grows in a relativistic star has mostly been calculated with a fixed spacetime. We calculate in full general relativity how fast gravitational waves alone damp or drive the counter-rotating $f$-modes with angular indices $\\ell=m=2$ and $\\ell=m=3$. We use three equat",
+    "date": "2026-12-29",
+    "source": "arXiv:2612.45933",
+    "href": "https://arxiv.org/abs/2612.45933",
+    "topic": "Gravitational Waves"
+   },
    {
     "title": "The pulsar PSR J0614+2229 was born with a tiny natal kick",
     "abs": "Most isolated neutron stars are born with large kicks of hundreds of km/s, but neutron stars in globular clusters and binaries demonstrate that some must receive weaker kicks. These have generally been difficult to measure since the velocities of the neutron star progenitors are usually unknown. Using Gaia Data Release 4 and archival Very Long Baseline Array astrometry, we show that the young (~90",
@@ -430,54 +478,6 @@
     "source": "arXiv:2612.39520",
     "href": "https://arxiv.org/abs/2612.39520",
     "topic": "Neutron Stars"
-   },
-   {
-    "title": "Observations of 174 pulsars at 8.60 GHz using the TMRT",
-    "abs": "We present simultaneous observations of 174 pulsars at 2.25 and 8.60~GHz with the Shanghai Tianma Radio Telescope (TMRT). Using updated timing ephemerides derived from the 2.25~GHz data, we phase-aligned and combined multi-epoch 8.60~GHz observations to improve sensitivity. All 174 pulsars were detected at both frequencies, including 169 non-recycled pulsars and five recycled pulsars. For non-recy",
-    "date": "2026-12-23",
-    "source": "arXiv:2612.39493",
-    "href": "https://arxiv.org/abs/2612.39493",
-    "topic": "Neutron Stars"
-   },
-   {
-    "title": "Optical Variability of Five Spider Pulsars Observed with TESS",
-    "abs": "Spider millisecond pulsars (MSPs) provide valuable laboratories for studying orbital variability and binary interactions with their low-mass companions. We analyze multi-epoch \\textit{Transiting Exoplanet Survey Satellite} (\\textit{TESS}) photometry of five spider MSP binaries: the transitional MSPs J1023$+$0038 and J1227$-$4853, the huntsman MSP J1417$-$4402, and the redbacks J2039$-$5617 and J23",
-    "date": "2026-12-23",
-    "source": "arXiv:2612.39458",
-    "href": "https://arxiv.org/abs/2612.39458",
-    "topic": "Neutron Stars"
-   },
-   {
-    "title": "Finite-temperature superfluid fraction of neutrons in the crystalline inner crust of neutron stars",
-    "abs": "The unbound neutrons in the inner crust of a neutron star form a superfluid that has to flow through a crystal lattice of nuclear clusters. Bragg scattering by the lattice reduces the superfluid density, which enters the angular momentum budget of pulsar glitches and the thermal evolution of the star. It was recently realized that the interband response of the paired neutrons raises the superfluid",
-    "date": "2026-12-23",
-    "source": "arXiv:2612.39276",
-    "href": "https://arxiv.org/abs/2612.39276",
-    "topic": "Neutron Stars"
-   },
-   {
-    "title": "PTABlox: joint Bayesian inference of pulsar timing and noise parameters using a delayed acceptance architecture",
-    "abs": "Context. Slow variations in pulse arrival times can arise from spin evolution or time-correlated noise. Fitting both jointly propagates noise uncertainty into the timing estimates, but recalculating the residuals for a non-linear timing model is costly. Aims. PTABlox is designed to obtain robust joint estimates of pulsar timing and noise parameters using the full Tempo2 timing model. Methods. Duri",
-    "date": "2026-12-23",
-    "source": "arXiv:2612.39174",
-    "href": "https://arxiv.org/abs/2612.39174",
-    "topic": "Neutron Stars"
-   },
-   {
-    "title": "General cubic curvature corrections to compact stars in gravitational EFTs",
-    "abs": "We investigate general cubic curvature corrections to compact stars within the effective field theory of gravity. Treating the eight independent six-derivative operators perturbatively, we construct static, spherically symmetric stellar solutions and compute corrections to their gravitational masses. To ensure regularity, we introduce a prescription for regularizing and smoothing the stellar equat",
-    "date": "2026-12-23",
-    "source": "arXiv:2612.39120",
-    "href": "https://arxiv.org/abs/2612.39120",
-    "topic": "EoS"
-   },
-   {
-    "title": "Dark Matter Thermodynamics Decides Whether Accretion Collapses Stable Neutron Stars",
-    "abs": "Can dark matter (DM) accretion collapse a neutron star that has a stable equilibrium with its particle numbers? Using general-relativistic two-fluid hydrodynamics, we find that the thermodynamics of the shocked DM decides. Without thermal pressure, accreting $0.02$ solar masses of DM collapses stars up to $0.043$ solar masses below the equilibrium stability limit, more so for faster infall. A ther",
-    "date": "2026-12-23",
-    "source": "arXiv:2612.38945",
-    "href": "https://arxiv.org/abs/2612.38945",
-    "topic": "Dark Matter"
    }
   ]
  }
