@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:36Z",
+ "updated": "2027-01-01T08:54Z",
  "note": "Regenerated daily by .github/workflows/update-feeds.yml (scripts/update_feeds.py).",
  "conferences": [],
  "positions": [],
@@ -235,6 +235,15 @@
     "doi": "10.1016/j.dark.2026.102559"
    },
    {
+    "title": "Ce II-IV emission in kilonovae with  R  -matrix collision strengths and distorted-wave recombination rates",
+    "authors": "Leo P Mulholland, Niamh Ferguson, Luke J Shingles et al.",
+    "journal": "Monthly Notices of the Royal Astronomical Society",
+    "ref": "Monthly Notices of the Royal Astronomical Society, stag2500",
+    "date": "2026-12-31",
+    "href": "https://doi.org/10.1093/mnras/stag2500",
+    "doi": "10.1093/mnras/stag2500"
+   },
+   {
     "title": "Kinematically isolating intracluster light in AS1063: a distinct stellar population tracing the dark matter core",
     "authors": "Callum Bellhouse, Steven Bamford, Nina Hatch et al.",
     "journal": "Monthly Notices of the Royal Astronomical Society",
@@ -323,18 +332,41 @@
     "date": "2026-12-01",
     "href": "https://doi.org/10.1016/j.dark.2026.102519",
     "doi": "10.1016/j.dark.2026.102519"
-   },
-   {
-    "title": "Microscopic interaction versus purely gravitational coupling in strange quark stars admixed with dark matter: A one–fluid and two–fluid comparison",
-    "authors": "J. Sedaghat, G.H. Bordbar, M. Haghighat et al.",
-    "journal": "Physics of the Dark Universe",
-    "ref": "Physics of the Dark Universe 54, 102533",
-    "date": "2026-12-01",
-    "href": "https://doi.org/10.1016/j.dark.2026.102533",
-    "doi": "10.1016/j.dark.2026.102533"
    }
   ],
   "arxiv": [
+   {
+    "title": "Stable time evolution of perturbations of rapidly rotating neutron stars in full general relativity",
+    "abs": "We present a number of modifications to a previously published set of time evolution equations that govern perturbations of arbitrarily rotating neutron stars in full general relativity. These changes remove several sources of instabilities that were inherent to the previous formulation. In the hydrodynamics, an energy functional shows that standard artificial viscosity may inject energy into the ",
+    "date": "2026-12-31",
+    "source": "arXiv:2612.51083",
+    "href": "https://arxiv.org/abs/2612.51083",
+    "topic": "Neutron Stars"
+   },
+   {
+    "title": "A Near-Eddington X-Ray Pulsar in a Metal-Poor Dwarf Galaxy",
+    "abs": "Transient X-ray pulsars probe extreme accretion onto strongly magnetized neutron stars, but their donor stars remain poorly characterized in metal-poor galaxies beyond the Magellanic Clouds. We report the discovery of \\src, the first X-ray pulsar known in NGC~3109, a dwarf galaxy at 1.3~Mpc with one-eighth of the solar oxygen abundance. The source exhibits 46.7~s pulsations with two unequal peaks.",
+    "date": "2026-12-31",
+    "source": "arXiv:2612.50515",
+    "href": "https://arxiv.org/abs/2612.50515",
+    "topic": "Neutron Stars"
+   },
+   {
+    "title": "Pressure anisotropy and magnetic fields in neutron stars through gravitational waves",
+    "abs": "The internal physics of neutron stars remains poorly understood, particularly the effects of strong magnetic fields and pressure anisotropy. We derive orientation-dependent tidal equations for spherical stellar models, compare different equations of state (EoS), and analyze gravitational wave (GW) from binary neutron stars using Fisher information matrix and second-order Derivative Approximation f",
+    "date": "2026-12-31",
+    "source": "arXiv:2612.49830",
+    "href": "https://arxiv.org/abs/2612.49830",
+    "topic": "Gravitational Waves"
+   },
+   {
+    "title": "Semianalytic Modeling of Neutron Star Thermal X-Ray Pulse Profiles: Formulation, Validation, and Bayesian Inference",
+    "abs": "Bayesian inference of neutron-star masses, radii, and surface magnetic geometries from thermal X-ray pulse profiles requires millions of forward evaluations. Combining an analytic oblate Schwarzschild photon-transfer model with a closed-form intensity parameterization for a passively cooling hydrogen atmosphere (NSX), we construct an explicit approximate analytical expression for the observed spec",
+    "date": "2026-12-31",
+    "source": "arXiv:2612.49793",
+    "href": "https://arxiv.org/abs/2612.49793",
+    "topic": "Neutron Stars"
+   },
    {
     "title": "Preliminary VERITAS Investigation of Energy-Dependent Morphology in the CTA 1 Pulsar Wind Nebula",
     "abs": "In composite supernova remnant (SNR) systems, particle transport and escape are largely shaped by interactions between the pulsar wind nebula (PWN), the SNR shell, and the surrounding interstellar medium. CTA 1 is a ~14 kyr old composite SNR that is expanding into an inhomogeneous ambient medium and may be approaching PWN-SNR interaction, making it an ideal source for examining this process. It co",
@@ -446,38 +478,6 @@
     "source": "arXiv:2612.45933",
     "href": "https://arxiv.org/abs/2612.45933",
     "topic": "Gravitational Waves"
-   },
-   {
-    "title": "The pulsar PSR J0614+2229 was born with a tiny natal kick",
-    "abs": "Most isolated neutron stars are born with large kicks of hundreds of km/s, but neutron stars in globular clusters and binaries demonstrate that some must receive weaker kicks. These have generally been difficult to measure since the velocities of the neutron star progenitors are usually unknown. Using Gaia Data Release 4 and archival Very Long Baseline Array astrometry, we show that the young (~90",
-    "date": "2026-12-28",
-    "source": "arXiv:2612.45066",
-    "href": "https://arxiv.org/abs/2612.45066",
-    "topic": "Gravitational Waves"
-   },
-   {
-    "title": "Probing Cosmic Topology with the Stochastic Gravitational-Wave Background: Discrete Spectra,Cubic Selection Rules, and Pulsar-Timing-Array Projection",
-    "abs": "Compact spatial topology restricts tensor eigenmodes in a Friedmann-Lemaître-Robertson-Walker universe and can leave signatures in the stochastic gravitational-wave background (SGWB). We develop a compact-space tensor-mode treatment for the cubic 3-torus $T^3$, with the 3-sphere $S^3$ as a maximally symmetric comparison. Recovering the flat continuum limit for the polarization-summed dimensionless",
-    "date": "2026-12-28",
-    "source": "arXiv:2612.44578",
-    "href": "https://arxiv.org/abs/2612.44578",
-    "topic": "Gravitational Waves"
-   },
-   {
-    "title": "Dynamical response of kaon-condensed matter to neutron-star oscillations",
-    "abs": "Dynamical response of kaon-condensed phase to neutron-star oscillations is investigated. The adiabatic sound velocity with frozen weak reactions, generated by oscillations of neutron stars, is obtained in the low-temperature case. Combined with the standard sound velocity, which has kink structures at the onset of additional particles such as hyperons and kaon condensation, it is shown that a sign",
-    "date": "2026-12-28",
-    "source": "arXiv:2612.44437",
-    "href": "https://arxiv.org/abs/2612.44437",
-    "topic": "Oscillations"
-   },
-   {
-    "title": "Can Higgs-portal fermionic dark matter mimic the quark-matter signatures in the neutron-star mass--radius curve?",
-    "abs": "Recent Bayesian analyses of neutron-star (NS) mass--radius curves identify two geometric criteria favoring deconfined quark matter in NS cores: a local radius maximum ($dR/dM=0$) at a mass $M_{\\rm turn}>1.7\\,M_\\odot$, and a radius contrast $X=[R(2.0)-R(1.6)]-[R(1.6)-R(1.4)]>-0.2$ km. Since dark matter (DM) captured in NSs also alters their structure, we ask whether a dark core could mimic this sig",
-    "date": "2026-12-27",
-    "source": "arXiv:2612.48646",
-    "href": "https://arxiv.org/abs/2612.48646",
-    "topic": "Dark Matter"
    }
   ]
  }
